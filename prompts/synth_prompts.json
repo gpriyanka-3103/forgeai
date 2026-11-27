@@ -1,0 +1,26 @@
+[
+  {
+    "out": "docs_hr/leave_policy.txt",
+    "prompt": "Write a realistic HR Leave Policy document for shore staff of a shipping company, about 500 words. Include specific numbers: annual leave days, carry-over limit and expiry date, sick leave days, medical certificate rule, parental leave weeks for primary and secondary caregivers, how many days in advance to request leave. Use section headings. Output only the document text."
+  },
+  {
+    "out": "docs_hr/code_of_conduct.txt",
+    "prompt": "Write a realistic Code of Conduct for shore staff of a shipping company, about 500 words. Include specific rules: working hours, dress code, gifts and hospitality limit in dollars, conflict of interest reporting deadline in days, social media rules, and disciplinary steps. Use section headings. Output only the document text."
+  },
+  {
+    "out": "docs_hr/resignation_and_travel.txt",
+    "prompt": "Write a realistic HR document about Resignation, Notice Periods and Business Travel for shore staff of a shipping company, about 500 words. Include notice period days by years of service, handover rules, final pay timing, daily travel allowance in dollars, and the approval needed for flights. Use section headings. Output only the document text."
+  },
+  {
+    "out": "docs_ship/spares_catalogue.csv",
+    "prompt": "Output ONLY a CSV with this exact header: part_no,description,category,unit_price_usd,stock,supplier,lead_time_days. Then add 30 rows of realistic ship spare parts (fuel filters, gaskets, pumps, bearings, valves, lube oil, etc). Part numbers like SP-1001. Suppliers must be one of: MarineParts Ltd, OceanTech Supply. No explanation, no markdown."
+  },
+  {
+    "out": "docs_ship/marineparts_terms.txt",
+    "prompt": "Write a realistic supplier terms document for MarineParts Ltd, a ship spares supplier, about 400 words. Include payment terms in days, minimum order value in dollars, delivery lead times, discount for orders above a threshold, return policy days, and warranty months. Use section headings. Output only the document text."
+  },
+  {
+    "out": "docs_ship/oceantech_terms.txt",
+    "prompt": "Write a realistic supplier terms document for OceanTech Supply, a ship spares supplier, about 400 words. Include payment terms in days, minimum order value in dollars, express shipping surcharge percent, return policy days, warranty months, and emergency delivery rules. Use section headings. Output only the document text."
+  }
+]

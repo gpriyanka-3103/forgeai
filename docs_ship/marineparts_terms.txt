@@ -1,0 +1,70 @@
+# Supplier Terms Document for MarineParts Ltd
+
+## General Information
+
+MarineParts Ltd, hereinafter referred to as “Supplier”, and [Buyer’s Name], hereinafter referred to as “Buyer”, hereby agree to the terms and conditions set forth herein. These terms are effective as of the date of agreement.
+
+## Order Placement
+
+1. Order Placement: Orders will be placed by Buyer through the Supplier’s designated online ordering system or by contacting Supplier’s sales department. All orders must be placed in writing or via Supplier’s designated online platform. Any order not placed in accordance with these terms may be rejected by Supplier.
+
+## Payment Terms
+
+2. Payment Terms: The Buyer shall pay Supplier for all orders within 30 days of the date of the invoice. Late payments will incur an additional charge of 1.5% per month on the unpaid amount. All payments should be made via bank transfer to Supplier’s account provided by Supplier.
+
+## Minimum Order Value
+
+3. Minimum Order Value: Orders must have a minimum value of $1,000 USD. Orders below this value will be combined with other orders and will not be considered until they meet the minimum order value.
+
+## Delivery Lead Times
+
+4. Delivery Lead Times: The delivery lead times will be as follows:
+   - Standard Delivery: 30 days from the date of payment
+   - Expedited Delivery: 15 days from the date of payment, for an additional 10% of the order value
+   - Custom Delivery: As per the Supplier’s schedule, which may vary due to factors such as materials availability, manufacturing schedule, and other unforeseen circumstances.
+
+## Discount Policy
+
+5. Discount Policy: Orders totaling $5,000 or more will be eligible for a 2% discount. Orders exceeding $10,000 will be eligible for a 4% discount. Discounts will be applied directly to the invoice amount. Discounts will not apply to shipping costs, taxes, or any other fees.
+
+## Returns and Exchanges
+
+6. Returns and Exchanges: Returns will only be accepted within 14 days of delivery. The item must be in its original condition, with all tags intact, and in the original packaging. Only minor defects and damages due to shipping can be returned. The Buyer shall be responsible for the cost of returning the item. If the item is not accepted for return, the Buyer will be charged the full order value. No returns or exchanges will be accepted for custom orders.
+
+## Warranty
+
+7. Warranty: MarineParts Ltd warrants to the Buyer that all products supplied by Supplier will be free from defects and will conform to the specifications and quality standards agreed upon by both parties. The warranty period is 6 months from the date of delivery. In the event of a defect, the Buyer may return the product for replacement or refund, at Supplier’s discretion.
+
+## Termination
+
+8. Termination: Supplier may terminate this agreement at any time by providing the Buyer with 30 days written notice. In the event of Buyer’s breach of this agreement, Supplier may terminate the agreement immediately by providing the Buyer with 14 days written notice.
+
+## Governing Law
+
+9. Governing Law: This agreement shall be governed by and construed in accordance with the laws of [Country], without giving effect to any principles of conflicts of law that would result in the application of the laws of any other jurisdiction.
+
+This agreement constitutes the entire understanding between the parties and supersedes all prior negotiations, agreements, or understandings, whether written or oral. Any amendments to this agreement must be made in writing and signed by both parties.
+
+By signing below, the Buyer acknowledges that it has read, understood, and agrees to all terms and conditions of this Supplier Terms Document.
+
+---
+
+**Supplier:**
+
+MarineParts Ltd
+
+**Buyer:**
+
+[Buyer’s Name]
+
+Signature: _________________________
+
+Date: ______________________
+
+Signature: _________________________
+
+Date: ______________________
+
+---
+
+Please Note: These terms are subject to change without prior notice. Final terms and conditions may differ based on specific circumstances and negotiations.

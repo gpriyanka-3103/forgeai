@@ -1,0 +1,31 @@
+part_no,description,category,unit_price_usd,stock,supplier,lead_time_days
+SP-1001,Fuel injector O-ring kit for MAN B&W V90MC-C,Engine,295.50,20,MarineParts Ltd,15
+SP-1002,Cooling water pump for Wartsila VSD120,Engine,150.00,30,OceanTech Supply,5
+SP-1003,Hydraulic seal for MTU 15L40,Seals,180.00,10,MarineParts Ltd,10
+SP-1004,Piston ring set for Caterpillar C32,Engine,90.00,25,MarineParts Ltd,7
+SP-1005,Shaft seal for MTU 16V400,Seals,220.00,5,OceanTech Supply,20
+SP-1006,Hydraulic filter for Caterpillar C32,Filters,120.00,15,MarineParts Ltd,5
+SP-1007,Sealing compound for Sulzer 6GAA,Seals,80.00,30,OceanTech Supply,7
+SP-1008,Compression ring set for Caterpillar C32,Engine,75.00,20,MarineParts Ltd,10
+SP-1009,Sealing ring for Wartsila 6GAA,Seals,130.00,5,OceanTech Supply,15
+SP-1010,Piston cooling sleeve for Wartsila 6GAA,Engine,105.00,25,MarineParts Ltd,5
+SP-1011,Hydraulic valve for MTU 15L40,Valves,110.00,10,OceanTech Supply,14
+SP-1012,Lubricating oil for Caterpillar C32,Lubricants,190.00,20,MarineParts Ltd,7
+SP-1013,High pressure fuel injector for MAN B&W V90MC-C,Electrical,275.50,30,OceanTech Supply,3
+SP-1014,Hydraulic pump for Wartsila 6GAA,Pumps,160.00,5,OceanTech Supply,5
+SP-1015,Seal for Sulzer 6GAA,Seals,150.00,5,MarineParts Ltd,5
+SP-1016,Fuel injector O-ring kit for Caterpillar C30,Engine,245.50,15,MarineParts Ltd,10
+SP-1017,Sealing ring set for Detroit DD5,Pumps,180.75,20,MarineParts Ltd,15
+SP-1018,Hydraulic pump O-ring set for Volvo V730,Valves,150.25,5,MarineParts Ltd,5
+SP-1019,Filter element for Cummins ISL8.9,Electrical,300.50,10,MarineParts Ltd,5
+SP-1020,Steam valve for MAN 12V48/55,Valves,220.90,18,MarineParts Ltd,10
+SP-1021,Fuel pump seal kit for Detroit DD11,Seals,75.25,30,MarineParts Ltd,5
+SP-1022,Water pump bearing for Cummins ISL8.9,Bearings,85.10,10,MarineParts Ltd,5
+SP-1023,Piston cooling fan assembly for CAT C15,Electrical,250.75,5,MarineParts Ltd,5
+SP-1024,Hydraulic hose fitting set for Detroit DD8,Pumps,95.50,20,MarineParts Ltd,15
+SP-1025,Sealing ring set for Cummins ISL8.9,Seals,40.25,15,MarineParts Ltd,10
+SP-1026,Exhaust manifold gasket for Caterpillar C7,Bearings,50.10,5,MarineParts Ltd,5
+SP-1027,Valve cover seal set for Cummins ISL8.9,Seals,100.50,10,MarineParts Ltd,15
+SP-1028,Coolant pump bearing for Caterpillar C7,Bearings,45.10,15,MarineParts Ltd,5
+SP-1029,Hydraulic motor O-ring set for Detroit DD5,Pumps,180.75,5,MarineParts Ltd,10
+SP-1030,Sealing ring set for Caterpillar C30,Seals,24.50,20,MarineParts Ltd,5
