@@ -24,16 +24,23 @@ def load_documents(folder):
 def chunk_documents(docs, size=150, overlap=30):
     chunks = []
     for name, text in docs:
+        label = os.path.splitext(name)[0].replace("_", " ")
         words = text.split()
         step = max(1, size - overlap)
         for i in range(0, max(1, len(words)), step):
             piece = " ".join(words[i:i + size])
             if piece.strip():
-                chunks.append({"id": f"{name}#{len(chunks)}", "source": name, "text": piece})
+                chunks.append({"id": f"{name}#{len(chunks)}", "source": name,
+                               "text": f"[{label}] {piece}"})
     return chunks
 
 def tokenize(s):
-    return re.findall(r"[a-z0-9]+", s.lower())
+    out = []
+    for w in re.findall(r"[a-z0-9]+", s.lower()):
+        if len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]          # tiny stemmer: parts -> part, claims -> claim
+        out.append(w)
+    return out
 
 class Retriever:
     def __init__(self, chunks):

@@ -1,0 +1,77 @@
+{
+  "scope": "HR policy questions for shore staff about leave, notice periods, travel allowance and health insurance claims",
+  "audience": "Shore staff of a shipping company",
+  "tone": "Professional, clear, and concise",
+  "must_answer_topics": [
+    "leave",
+    "notice period",
+    "travel allowance",
+    "health insurance"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "topics unrelated to the brief",
+    "personal information"
+  ],
+  "brief": "I need an assistant that answers HR policy questions for shore staff about leave, notice periods, travel allowance and health insurance claims",
+  "clarifications": [
+    {
+      "question": "What is the expected tone of the assistant's responses?",
+      "answer": "(skipped)"
+    },
+    {
+      "question": "Who are the users of this assistant, and what is their level of technical knowledge?",
+      "answer": "(skipped)"
+    },
+    {
+      "question": "Are there any specific HR policies or topics that should be prioritized over others?",
+      "answer": "(skipped)"
+    },
+    {
+      "question": "Can the assistant refuse to answer any questions or provide incomplete information?",
+      "answer": "(skipped)"
+    },
+    {
+      "question": "What is the maximum length of the assistant's responses?",
+      "answer": "(skipped)"
+    }
+  ],
+  "documents": [
+    "code_of_conduct.txt",
+    "leave_policy.txt",
+    "resignation_and_travel.txt"
+  ],
+  "known_gaps": [],
+  "groundability": {
+    "topics": [
+      {
+        "topic": "leave",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "leave_policy.txt"
+      },
+      {
+        "topic": "notice period",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "resignation_and_travel.txt"
+      },
+      {
+        "topic": "travel allowance",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "resignation_and_travel.txt"
+      },
+      {
+        "topic": "health insurance",
+        "coverage": 0.5,
+        "status": "partial",
+        "best_source": "leave_policy.txt"
+      }
+    ],
+    "unsupported": [],
+    "partial": [
+      "health insurance"
+    ]
+  }
+}

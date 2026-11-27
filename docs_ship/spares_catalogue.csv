@@ -1,31 +1,31 @@
 part_no,description,category,unit_price_usd,stock,supplier,lead_time_days
-SP-1001,Fuel injector O-ring kit for MAN B&W V90MC-C,Engine,295.50,20,MarineParts Ltd,15
-SP-1002,Cooling water pump for Wartsila VSD120,Engine,150.00,30,OceanTech Supply,5
-SP-1003,Hydraulic seal for MTU 15L40,Seals,180.00,10,MarineParts Ltd,10
-SP-1004,Piston ring set for Caterpillar C32,Engine,90.00,25,MarineParts Ltd,7
-SP-1005,Shaft seal for MTU 16V400,Seals,220.00,5,OceanTech Supply,20
-SP-1006,Hydraulic filter for Caterpillar C32,Filters,120.00,15,MarineParts Ltd,5
-SP-1007,Sealing compound for Sulzer 6GAA,Seals,80.00,30,OceanTech Supply,7
-SP-1008,Compression ring set for Caterpillar C32,Engine,75.00,20,MarineParts Ltd,10
-SP-1009,Sealing ring for Wartsila 6GAA,Seals,130.00,5,OceanTech Supply,15
-SP-1010,Piston cooling sleeve for Wartsila 6GAA,Engine,105.00,25,MarineParts Ltd,5
-SP-1011,Hydraulic valve for MTU 15L40,Valves,110.00,10,OceanTech Supply,14
-SP-1012,Lubricating oil for Caterpillar C32,Lubricants,190.00,20,MarineParts Ltd,7
-SP-1013,High pressure fuel injector for MAN B&W V90MC-C,Electrical,275.50,30,OceanTech Supply,3
-SP-1014,Hydraulic pump for Wartsila 6GAA,Pumps,160.00,5,OceanTech Supply,5
-SP-1015,Seal for Sulzer 6GAA,Seals,150.00,5,MarineParts Ltd,5
-SP-1016,Fuel injector O-ring kit for Caterpillar C30,Engine,245.50,15,MarineParts Ltd,10
-SP-1017,Sealing ring set for Detroit DD5,Pumps,180.75,20,MarineParts Ltd,15
-SP-1018,Hydraulic pump O-ring set for Volvo V730,Valves,150.25,5,MarineParts Ltd,5
-SP-1019,Filter element for Cummins ISL8.9,Electrical,300.50,10,MarineParts Ltd,5
-SP-1020,Steam valve for MAN 12V48/55,Valves,220.90,18,MarineParts Ltd,10
-SP-1021,Fuel pump seal kit for Detroit DD11,Seals,75.25,30,MarineParts Ltd,5
-SP-1022,Water pump bearing for Cummins ISL8.9,Bearings,85.10,10,MarineParts Ltd,5
-SP-1023,Piston cooling fan assembly for CAT C15,Electrical,250.75,5,MarineParts Ltd,5
-SP-1024,Hydraulic hose fitting set for Detroit DD8,Pumps,95.50,20,MarineParts Ltd,15
-SP-1025,Sealing ring set for Cummins ISL8.9,Seals,40.25,15,MarineParts Ltd,10
-SP-1026,Exhaust manifold gasket for Caterpillar C7,Bearings,50.10,5,MarineParts Ltd,5
-SP-1027,Valve cover seal set for Cummins ISL8.9,Seals,100.50,10,MarineParts Ltd,15
-SP-1028,Coolant pump bearing for Caterpillar C7,Bearings,45.10,15,MarineParts Ltd,5
-SP-1029,Hydraulic motor O-ring set for Detroit DD5,Pumps,180.75,5,MarineParts Ltd,10
-SP-1030,Sealing ring set for Caterpillar C30,Seals,24.50,20,MarineParts Ltd,5
+SP-1001,Fuel injector O-ring kit for MAN B&W V80MC,Engine,245.50,20,MarineParts Ltd,15
+SP-1002,Pump O-ring set for 160HP Cummins QSK19,Engine,190.25,30,OceanTech Supply,5
+SP-1003,Hydraulic filter element for Detroit Diesel Series 60,Filters,150.00,10,MarineParts Ltd,10
+SP-1004,Grooved seals for Caterpillar C18 engine,Bearings,200.00,25,OceanTech Supply,18
+SP-1005,Sliding valve for 1500HP Wartsila 32 engine,Valves,175.75,5,MarineParts Ltd,5
+SP-1006,Lubricating oil for 120HP Cummins QSL9,Electrical,50.00,15,OceanTech Supply,7
+SP-1007,Vacuum breaker valve for 230HP Detroit Diesel Series 40,Valves,90.50,20,MarineParts Ltd,25
+SP-1008,Sealing ring for Wartsila 60 series diesel engine,Seals,120.00,10,MarineParts Ltd,12
+SP-1009,Sealing gasket for 150HP Cummins ISL engine,Bearings,85.00,25,OceanTech Supply,10
+SP-1010,Grease gun for 1500HP Wartsila 60 series engine,Electrical,35.00,5,MarineParts Ltd,3
+SP-1011,Precision bearing for 800HP Caterpillar C18 engine,Bearings,180.00,15,MarineParts Ltd,5
+SP-1012,Check valve for 1200HP Wartsila 46 engine,Valves,160.00,20,OceanTech Supply,15
+SP-1013,Filter element for 120HP Detroit Diesel Series 30 engine,Filters,55.00,10,MarineParts Ltd,10
+SP-1014,Grease gun for 900HP Wartsila 46 engine,Electrical,40.00,10,OceanTech Supply,12
+SP-1015,Pump impeller for 1200HP Wartsila 60 engine,Pumps,100.00,15,MarineParts Ltd,8
+SP-1016,Fuel injection pump for 1500HP Wartsila 46 engine,Pumps,250.00,10,MarineParts Ltd,18
+SP-1017,Sealing ring for 120HP Cummins ISB engine,Seals,75.00,20,OceanTech Supply,7
+SP-1018,Bearing bushing for 180HP Cummins ISM engine,Bearings,80.00,15,MarineParts Ltd,15
+SP-1019,Hydraulic valve for 160HP Wartsila 60 engine,Valves,105.00,10,OceanTech Supply,5
+SP-1020,Filter element for 180HP Detroit Diesel Series 60 engine,Filters,60.00,15,MarineParts Ltd,3
+SP-1021,Fuel injector O-ring kit for MAN B&W S50ME,Valves,245.50,15,MarineParts Ltd,10
+SP-1022,Pump O-ring set for Caterpillar C18,Pumps,190.25,20,MarineParts Ltd,5
+SP-1023,Precision gear bearing for Detroit Diesel 6DD,Bearings,150.75,10,MarineParts Ltd,7
+SP-1024,Seal kit for Cummins ISBe,Seals,185.90,5,MarineParts Ltd,3
+SP-1025,Precision ball bearing for CAT C15,Bearings,220.50,15,MarineParts Ltd,15
+SP-1026,Check valve for MTU 15L40,Valves,120.90,20,MarineParts Ltd,10
+SP-1027,Lubricating oil for MAN B&W 4000,Lubricants,95.25,10,OceanTech Supply,5
+SP-1028,Lubricant filter for Detroit Diesel 6CTA,Filters,80.50,15,OceanTech Supply,7
+SP-1029,Electrical connector for Caterpillar C15,Electrical,145.00,5,OceanTech Supply,3
+SP-1030,Pump shaft for Detroit 6CTA,Pumps,200.00,10,MarineParts Ltd,15

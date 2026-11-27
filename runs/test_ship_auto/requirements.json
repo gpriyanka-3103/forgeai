@@ -1,0 +1,75 @@
+{
+  "scope": "To assist the procurement team in finding ship spare parts, comparing supplier terms, and explaining customs duty on imports.",
+  "audience": "Procurement team members, including buyers and suppliers.",
+  "tone": "Professional and informative.",
+  "must_answer_topics": [
+    "supplier terms",
+    "lead time"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "customs regulations",
+    "product specifications",
+    "market trends",
+    "supplier performance reviews",
+    "internal company policies",
+    "customs duty (not covered by the documents)",
+    "cost comparison (not covered by the documents)"
+  ],
+  "brief": "I need an assistant that helps the procurement team find ship spare parts, compare supplier terms, and explain customs duty on imports",
+  "clarifications": [
+    {
+      "question": "What is the expected tone of the assistant's communication with the procurement team?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "Who are the primary users of the assistant (e.g., procurement team members, suppliers, etc.)?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "What specific topics should the assistant prioritize in its explanations and comparisons (e.g., cost, lead time, customs duty)?",
+      "answer": "(requester not available - use sensible defaults)"
+    }
+  ],
+  "documents": [
+    "marineparts_terms.txt",
+    "oceantech_terms.txt",
+    "spares_catalogue.csv"
+  ],
+  "known_gaps": [
+    "customs duty",
+    "cost comparison"
+  ],
+  "groundability": {
+    "topics": [
+      {
+        "topic": "supplier terms",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "marineparts_terms.txt"
+      },
+      {
+        "topic": "customs duty",
+        "coverage": 0.5,
+        "status": "unsupported",
+        "best_source": "marineparts_terms.txt"
+      },
+      {
+        "topic": "lead time",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "spares_catalogue.csv"
+      },
+      {
+        "topic": "cost comparison",
+        "coverage": 0.5,
+        "status": "unsupported",
+        "best_source": "marineparts_terms.txt"
+      }
+    ],
+    "unsupported": [
+      "customs duty",
+      "cost comparison"
+    ]
+  }
+}
