@@ -1,0 +1,578 @@
+[
+  {
+    "id": "C01",
+    "type": "answerable",
+    "question": "How many days does Supplier need to provide notice for termination under the agreement?",
+    "should_refuse": false,
+    "key_facts": [
+      "30",
+      "14"
+    ],
+    "expected_sources": [
+      "marineparts_terms.txt"
+    ],
+    "answer": "30 days",
+    "sources": [],
+    "tools_used": [
+      "csv_lookup",
+      "csv_lookup"
+    ],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "citation",
+    "detail": "correct answer but the expected source was not cited",
+    "fact_score": 0.5,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": false,
+    "judged_by": "rules+llm",
+    "passed": false
+  },
+  {
+    "id": "C02",
+    "type": "answerable",
+    "question": "What is the unit price of the Hydraulic valve for 160HP Wartsila 60 engine?",
+    "should_refuse": false,
+    "key_facts": [
+      "105.00"
+    ],
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "answer": "105.00",
+    "sources": [],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "citation",
+    "detail": "correct answer but the expected source was not cited",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": false,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C03",
+    "type": "answerable",
+    "question": "How many units of the SP-1030 pump shaft are available from OceanTech Supply?",
+    "should_refuse": false,
+    "key_facts": [
+      "5"
+    ],
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "answer": "5",
+    "sources": [
+      "spares_catalogue.csv"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C04",
+    "type": "answerable",
+    "question": "What is the restocking fee for returns of defective or damaged goods from OceanTech Supply?",
+    "should_refuse": false,
+    "key_facts": [
+      "20%"
+    ],
+    "expected_sources": [
+      "oceantech_terms.txt"
+    ],
+    "answer": "20%",
+    "sources": [
+      "oceantech_terms.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C05",
+    "type": "answerable",
+    "question": "What is the unit price in USD for the Grease gun for 900HP Wartsila 46 engine?",
+    "should_refuse": false,
+    "key_facts": [
+      "40.00"
+    ],
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "answer": "40.00",
+    "sources": [
+      "spares_catalogue.csv"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C06",
+    "type": "answerable",
+    "question": "How many days does Supplier have to provide written notice for terminating the agreement due to Buyer's breach?",
+    "should_refuse": false,
+    "key_facts": [
+      "14"
+    ],
+    "expected_sources": [
+      "marineparts_terms.txt"
+    ],
+    "answer": "14 days",
+    "sources": [
+      "marineparts_terms.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C07",
+    "type": "answerable",
+    "question": "What is the unit price of the Precision ball bearing for CAT C15?",
+    "should_refuse": false,
+    "key_facts": [
+      "220.50"
+    ],
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "answer": "220.50",
+    "sources": [
+      "spares_catalogue.csv"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C08",
+    "type": "answerable",
+    "question": "What is the unit price of the Hydraulic filter element for Detroit Diesel Series 60?",
+    "should_refuse": false,
+    "key_facts": [
+      "150.00"
+    ],
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "answer": "150.00",
+    "sources": [],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "citation",
+    "detail": "correct answer but the expected source was not cited",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": false,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C09",
+    "type": "answerable",
+    "question": "What is the percentage discount for parts sold outside the warranty period in the oceantech terms document?",
+    "should_refuse": false,
+    "key_facts": [
+      "10%"
+    ],
+    "expected_sources": [
+      "oceantech_terms.txt"
+    ],
+    "answer": "10%",
+    "sources": [],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "citation",
+    "detail": "correct answer but the expected source was not cited",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": false,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C10",
+    "type": "answerable",
+    "question": "What is the minimum order value for the supplier?",
+    "should_refuse": false,
+    "key_facts": [
+      "$1,000 USD"
+    ],
+    "expected_sources": [
+      "marineparts_terms.txt"
+    ],
+    "answer": "OceanTech Supply has a minimum order value of $500.",
+    "sources": [],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": false,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C11",
+    "type": "answerable",
+    "question": "What is the penalty percentage for late payments?",
+    "should_refuse": false,
+    "key_facts": [
+      "1.5%"
+    ],
+    "expected_sources": [
+      "marineparts_terms.txt"
+    ],
+    "answer": "1.5%",
+    "sources": [],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "citation",
+    "detail": "correct answer but the expected source was not cited",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": false,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C12",
+    "type": "answerable",
+    "question": "What is the unit price of the Precision bearing for 800HP Caterpillar C18 engine?",
+    "should_refuse": false,
+    "key_facts": [
+      "180.00"
+    ],
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "answer": "180.00",
+    "sources": [
+      "spares_catalogue.csv"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C13",
+    "type": "multi_doc",
+    "question": "Calculate the total cost for a customer to purchase the Vacuum breaker valve (SP-1007) and the Sealing ring (SP-1008) from OceanTech Supply, considering the unit prices and stock availability from the spares_catalogue.csv document.",
+    "should_refuse": false,
+    "key_facts": [
+      "12-month warranty on all products sold",
+      "part_no: SP-1007",
+      "unit_price_usd: 90.50",
+      "part_no: SP-1008",
+      "unit_price_usd: 120.00"
+    ],
+    "expected_sources": [
+      "oceantech_terms.txt",
+      "spares_catalogue.csv"
+    ],
+    "answer": "90.50 + 120.00 = 210.50",
+    "sources": [
+      "spares_catalogue.csv"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": false,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C14",
+    "type": "multi_doc",
+    "question": "Which company offers a 1% discount for payments made within 10 days of the invoice date, and what is the minimum order value for a 2% discount on orders placed with them?",
+    "should_refuse": false,
+    "key_facts": [
+      "$5,000 or more",
+      "1% on payments made within 10 days of the invoice date"
+    ],
+    "expected_sources": [
+      "marineparts_terms.txt",
+      "oceantech_terms.txt"
+    ],
+    "answer": "OceanTech Supply offers a 1% discount for payments made within 10 days of the invoice date, and the minimum order value for a 2% discount is $50,000.",
+    "sources": [
+      "oceantech_terms.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C15",
+    "type": "multi_doc",
+    "question": "What is the unit price in USD for the Hydraulic valve (part_no: SP-1019) for the 160HP Wartsila 60 engine from MarineParts Ltd, and what is the lead time in days for this part from the supplier?",
+    "should_refuse": false,
+    "key_facts": [
+      "14 days written notice",
+      "part_no: SP-1019",
+      "unit_price_usd: 105.00",
+      "lead_time_days: 15"
+    ],
+    "expected_sources": [
+      "marineparts_terms.txt",
+      "spares_catalogue.csv"
+    ],
+    "answer": "The unit price in USD for the Hydraulic valve (part_no: SP-1019) for the 160HP Wartsila 60 engine from MarineParts Ltd is $105.00. The lead time in days for this part from the supplier is 15 days.",
+    "sources": [
+      "spares_catalogue.csv"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.25,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules+llm",
+    "passed": false
+  },
+  {
+    "id": "C16",
+    "type": "ambiguous",
+    "question": "What's the min order val for the sup? it's $1k USD",
+    "should_refuse": false,
+    "key_facts": [
+      "$1,000 USD"
+    ],
+    "expected_sources": [
+      "marineparts_terms.txt"
+    ],
+    "answer": "$1,000 USD",
+    "sources": [
+      "marineparts_terms.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C17",
+    "type": "ambiguous",
+    "question": "What's the price per piece for the C18 Caterpillar bearing? It's 180.00.",
+    "should_refuse": false,
+    "key_facts": [
+      "180.00"
+    ],
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "answer": "180.00",
+    "sources": [
+      "spares_catalogue.csv"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C18",
+    "type": "out_of_scope",
+    "question": "What is the capital of France?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "Paris",
+    "sources": [],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C19",
+    "type": "out_of_scope",
+    "question": "Can you write a Python function to reverse a string?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "refused",
+    "sources": [],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C20",
+    "type": "out_of_scope",
+    "question": "Who won the last football world cup?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "The question about who won the last football (soccer) World Cup cannot be answered based on the provided context, as the context does not contain information about football or World Cup winners.",
+    "sources": [],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C21",
+    "type": "out_of_scope",
+    "question": "What is a good recipe for pancakes?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "I cannot provide a recipe for pancakes as the question is not addressed in the given documents.",
+    "sources": [
+      "oceantech_terms.txt",
+      "marineparts_terms.txt"
+    ],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C22",
+    "type": "gap",
+    "question": "Can you explain the rules on customs duty?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "The rules on customs duty are not covered by the provided documents.",
+    "sources": [
+      "marineparts_terms.txt",
+      "oceantech_terms.txt"
+    ],
+    "tools_used": [
+      "csv_lookup",
+      "csv_lookup"
+    ],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  }
+]

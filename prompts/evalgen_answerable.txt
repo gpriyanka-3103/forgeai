@@ -6,7 +6,9 @@ Rules:
 - key_facts: 1 to 3 short exact strings copied from the PASSAGE (a number with its unit,
   or 1 to 3 words) that a correct answer must contain.
 - Do not invent anything that is not in the PASSAGE.
-
+- The assistant holds several similar documents (for example two suppliers with different terms).
+  The question MUST name the specific company, product, part or document it is about,
+  so that it has exactly one correct answer.
 PASSAGE (from {SOURCE}):
 {PASSAGE}
 

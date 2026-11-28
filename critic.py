@@ -6,11 +6,14 @@ RULE_BANK = {
     "prompt_defect:facts": [
         ("Find the sentence in the CONTEXT that holds the requested number, date or name, "
          "then answer with it in one complete sentence.", False),
-        ("If the question asks to find or list items from a table and a tool is available, "
-         "call the tool first, then answer from its result.", True)],
+                ("Call the tool ONLY for questions about catalogue parts, prices, stock or lead times. "
+         "For policy, terms or contract questions, answer from the CONTEXT and never call the tool.", True)],
     "prompt_defect:citation": [
         ("Always fill 'sources' with the file names of the CONTEXT passages you used, "
          "written exactly as shown in square brackets.", False)],
+    "prompt_defect:empty_answer": [
+        ("Never leave 'answer' empty. If you cannot answer, set refused to true and write one "
+         "sentence saying the documents do not cover it.", False)],
     "hallucination": [
         ("Every number, date and name in your answer must appear word for word in the CONTEXT "
          "or a tool result. If you cannot find it there, refuse.", False),

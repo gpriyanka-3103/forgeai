@@ -23,7 +23,7 @@ def facts_in(facts, text):
 
 def good_question(q):
     q = str(q).strip()
-    return len(q.split()) >= 4 and "passage" not in q.lower()
+    return len(q.split()) >= 4 and "passage" not in q.lower() and "#" not in q and "{" not in q
 
 def build_eval_set(docs_folder, req, seed=7, n_answerable=12, n_multi=4):
     rnd = random.Random(seed)
@@ -111,7 +111,8 @@ def build_eval_set(docs_folder, req, seed=7, n_answerable=12, n_multi=4):
     for c in chunks:
         doc_vocab.update(tokenize(c["text"]))
     kept = 0
-    candidates = [str(q).strip() for q in (d or {}).get("questions", [])]
+    candidates = [str(q.get("question", "") if isinstance(q, dict) else q).strip()
+                  for q in (d or {}).get("questions", [])]
     candidates += ["What is the capital of France?",
                    "Can you write a Python function to reverse a string?",
                    "Who won the last football world cup?",

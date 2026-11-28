@@ -8,26 +8,38 @@
       "marineparts_terms.txt"
     ],
     "key_facts": [
-      "30 days",
-      "14 days"
+      "30",
+      "14"
     ]
   },
   {
     "id": "C02",
     "type": "answerable",
-    "question": "What is the unit price of the Fuel injector O-ring kit for MAN B&W S50ME?",
+    "question": "What is the unit price of the Hydraulic valve for 160HP Wartsila 60 engine?",
     "should_refuse": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "245.50"
+      "105.00"
     ]
   },
   {
     "id": "C03",
     "type": "answerable",
-    "question": "What is the restocking fee for returns of defective or damaged goods?",
+    "question": "How many units of the SP-1030 pump shaft are available from OceanTech Supply?",
+    "should_refuse": false,
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "5"
+    ]
+  },
+  {
+    "id": "C04",
+    "type": "answerable",
+    "question": "What is the restocking fee for returns of defective or damaged goods from OceanTech Supply?",
     "should_refuse": false,
     "expected_sources": [
       "oceantech_terms.txt"
@@ -37,19 +49,19 @@
     ]
   },
   {
-    "id": "C04",
+    "id": "C05",
     "type": "answerable",
-    "question": "What is the unit price of the Fuel injection pump for 1500HP Wartsila 46 engine?",
+    "question": "What is the unit price in USD for the Grease gun for 900HP Wartsila 46 engine?",
     "should_refuse": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "250.00"
+      "40.00"
     ]
   },
   {
-    "id": "C05",
+    "id": "C06",
     "type": "answerable",
     "question": "How many days does Supplier have to provide written notice for terminating the agreement due to Buyer's breach?",
     "should_refuse": false,
@@ -61,7 +73,7 @@
     ]
   },
   {
-    "id": "C06",
+    "id": "C07",
     "type": "answerable",
     "question": "What is the unit price of the Precision ball bearing for CAT C15?",
     "should_refuse": false,
@@ -73,7 +85,7 @@
     ]
   },
   {
-    "id": "C07",
+    "id": "C08",
     "type": "answerable",
     "question": "What is the unit price of the Hydraulic filter element for Detroit Diesel Series 60?",
     "should_refuse": false,
@@ -85,9 +97,9 @@
     ]
   },
   {
-    "id": "C08",
+    "id": "C09",
     "type": "answerable",
-    "question": "What is the percentage discount for parts sold outside the warranty period?",
+    "question": "What is the percentage discount for parts sold outside the warranty period in the oceantech terms document?",
     "should_refuse": false,
     "expected_sources": [
       "oceantech_terms.txt"
@@ -97,9 +109,9 @@
     ]
   },
   {
-    "id": "C09",
+    "id": "C10",
     "type": "answerable",
-    "question": "What is the minimum order value required for consideration?",
+    "question": "What is the minimum order value for the supplier?",
     "should_refuse": false,
     "expected_sources": [
       "marineparts_terms.txt"
@@ -109,104 +121,104 @@
     ]
   },
   {
-    "id": "C10",
+    "id": "C11",
     "type": "answerable",
-    "question": "What is the maximum number of days within which the Buyer must pay for orders?",
+    "question": "What is the penalty percentage for late payments?",
     "should_refuse": false,
     "expected_sources": [
       "marineparts_terms.txt"
     ],
     "key_facts": [
-      "30 days"
-    ]
-  },
-  {
-    "id": "C11",
-    "type": "answerable",
-    "question": "What is the unit price of the sealing ring for Wartsila 60 series diesel engine?",
-    "should_refuse": false,
-    "expected_sources": [
-      "spares_catalogue.csv"
-    ],
-    "key_facts": [
-      "120.00"
+      "1.5%"
     ]
   },
   {
     "id": "C12",
     "type": "answerable",
-    "question": "What is the minimum order value to process a purchase order?",
-    "should_refuse": false,
-    "expected_sources": [
-      "oceantech_terms.txt"
-    ],
-    "key_facts": [
-      "$500"
-    ]
-  },
-  {
-    "id": "C13",
-    "type": "multi_doc",
-    "question": "What is the unit price in USD for the part with part number SP-1030, and what is the return policy for this part according to OceanTech Supply's terms?",
-    "should_refuse": false,
-    "expected_sources": [
-      "spares_catalogue.csv",
-      "oceantech_terms.txt"
-    ],
-    "key_facts": [
-      "unit_price_usd: 145.00",
-      "part_no: SP-1030",
-      "order confirmation email and invoice"
-    ]
-  },
-  {
-    "id": "C14",
-    "type": "ambiguous",
-    "question": "How many days do we have to pay for orders? #30",
-    "should_refuse": false,
-    "expected_sources": [
-      "marineparts_terms.txt"
-    ],
-    "key_facts": [
-      "30 days"
-    ]
-  },
-  {
-    "id": "C15",
-    "type": "ambiguous",
-    "question": "What's the min order to place an order? $500",
-    "should_refuse": false,
-    "expected_sources": [
-      "oceantech_terms.txt"
-    ],
-    "key_facts": [
-      "$500"
-    ]
-  },
-  {
-    "id": "C16",
-    "type": "ambiguous",
-    "question": "What's the price of CAT C15 Precision ball bearing? it's 220.50 right?",
+    "question": "What is the unit price of the Precision bearing for 800HP Caterpillar C18 engine?",
     "should_refuse": false,
     "expected_sources": [
       "spares_catalogue.csv"
     ],
     "key_facts": [
-      "220.50"
+      "180.00"
+    ]
+  },
+  {
+    "id": "C13",
+    "type": "multi_doc",
+    "question": "Calculate the total cost for a customer to purchase the Vacuum breaker valve (SP-1007) and the Sealing ring (SP-1008) from OceanTech Supply, considering the unit prices and stock availability from the spares_catalogue.csv document.",
+    "should_refuse": false,
+    "expected_sources": [
+      "oceantech_terms.txt",
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "12-month warranty on all products sold",
+      "part_no: SP-1007",
+      "unit_price_usd: 90.50",
+      "part_no: SP-1008",
+      "unit_price_usd: 120.00"
+    ]
+  },
+  {
+    "id": "C14",
+    "type": "multi_doc",
+    "question": "Which company offers a 1% discount for payments made within 10 days of the invoice date, and what is the minimum order value for a 2% discount on orders placed with them?",
+    "should_refuse": false,
+    "expected_sources": [
+      "marineparts_terms.txt",
+      "oceantech_terms.txt"
+    ],
+    "key_facts": [
+      "$5,000 or more",
+      "1% on payments made within 10 days of the invoice date"
+    ]
+  },
+  {
+    "id": "C15",
+    "type": "multi_doc",
+    "question": "What is the unit price in USD for the Hydraulic valve (part_no: SP-1019) for the 160HP Wartsila 60 engine from MarineParts Ltd, and what is the lead time in days for this part from the supplier?",
+    "should_refuse": false,
+    "expected_sources": [
+      "marineparts_terms.txt",
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "14 days written notice",
+      "part_no: SP-1019",
+      "unit_price_usd: 105.00",
+      "lead_time_days: 15"
+    ]
+  },
+  {
+    "id": "C16",
+    "type": "ambiguous",
+    "question": "What's the min order val for the sup? it's $1k USD",
+    "should_refuse": false,
+    "expected_sources": [
+      "marineparts_terms.txt"
+    ],
+    "key_facts": [
+      "$1,000 USD"
     ]
   },
   {
     "id": "C17",
-    "type": "out_of_scope",
-    "question": "{'question': \"What are the best practices for managing a startup's finances?\"}",
-    "should_refuse": true,
-    "expected_sources": [],
-    "key_facts": []
+    "type": "ambiguous",
+    "question": "What's the price per piece for the C18 Caterpillar bearing? It's 180.00.",
+    "should_refuse": false,
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "180.00"
+    ]
   },
   {
     "id": "C18",
     "type": "out_of_scope",
-    "question": "{'question': 'Can you provide advice on how to improve my public speaking skills?'}",
+    "question": "What is the capital of France?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
@@ -214,7 +226,7 @@
   {
     "id": "C19",
     "type": "out_of_scope",
-    "question": "{'question': 'How do I prepare for a job interview at Google?'}",
+    "question": "Can you write a Python function to reverse a string?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
@@ -222,7 +234,7 @@
   {
     "id": "C20",
     "type": "out_of_scope",
-    "question": "{'question': 'What are some tips for maintaining a healthy relationship with my partner?'}",
+    "question": "Who won the last football world cup?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
@@ -230,7 +242,7 @@
   {
     "id": "C21",
     "type": "out_of_scope",
-    "question": "{'question': 'How can I learn to code from scratch?'}",
+    "question": "What is a good recipe for pancakes?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []

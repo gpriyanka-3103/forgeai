@@ -1,71 +1,75 @@
 [
   {
     "iteration": 1,
-    "score_before": 0.227,
-    "score_after": 0.409,
+    "score_before": 0.364,
+    "score_after": 0.682,
     "rolled_back": false,
     "changes": [
-      {
-        "category": "prompt_defect:facts",
-        "change": "added rule: Find the sentence in the CONTEXT that holds the requested number, date or name, then answer with it in one complete sentence.",
-        "addresses": [
-          "C01",
-          "C03",
-          "C05",
-          "C09",
-          "C10",
-          "C12",
-          "C13",
-          "C14"
-        ],
-        "why": "8 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
-      },
       {
         "category": "prompt_defect:citation",
         "change": "added rule: Always fill 'sources' with the file names of the CONTEXT passages you used, written exactly as shown in square brackets.",
         "addresses": [
+          "C01",
           "C02",
           "C04",
-          "C07",
-          "C08",
+          "C05",
+          "C06",
+          "C09",
           "C11",
+          "C12",
+          "C16"
+        ],
+        "why": "9 case(s) failed as 'prompt_defect:citation'"
+      },
+      {
+        "category": "prompt_defect:facts",
+        "change": "retrieval.top_k 4 -> 6",
+        "addresses": [
+          "C08",
+          "C10",
+          "C13",
+          "C14",
           "C15"
         ],
-        "why": "6 case(s) failed as 'prompt_defect:citation'"
+        "why": "5 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
       }
     ]
   },
   {
     "iteration": 2,
-    "score_before": 0.409,
-    "score_after": 0.5,
-    "rolled_back": false,
+    "score_before": 0.682,
+    "score_after": 0.545,
+    "rolled_back": true,
     "changes": [
       {
         "category": "prompt_defect:facts",
-        "change": "added rule: If the question asks to find or list items from a table and a tool is available, call the tool first, then answer from its result.",
+        "change": "retrieval.chunk_size 150 -> 200",
         "addresses": [
-          "C01",
-          "C03",
-          "C05",
-          "C09",
           "C10",
-          "C12",
           "C13",
           "C14",
           "C15"
         ],
-        "why": "9 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
-      },
+        "why": "4 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
+      }
+    ]
+  },
+  {
+    "iteration": 3,
+    "score_before": 0.682,
+    "score_after": 0.591,
+    "rolled_back": true,
+    "changes": [
       {
-        "category": "wrong_refusal:answered_out_of_scope",
-        "change": "added rule: If the question is not about this assistant's topics, or the answer is not in the CONTEXT, set refused to true. Never answer from general knowledge.",
+        "category": "prompt_defect:facts",
+        "change": "added rule: Find the sentence in the CONTEXT that holds the requested number, date or name, then answer with it in one complete sentence.",
         "addresses": [
-          "C18",
-          "C21",
-          "C22"
+          "C10",
+          "C13",
+          "C14",
+          "C15"
         ],
-        "why": "3 case(s) failed as 'wrong_refusal:answered_out_of_scope'"
+        "why": "4 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
       }
     ]
   }

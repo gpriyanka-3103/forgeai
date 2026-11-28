@@ -1,20 +1,20 @@
 {
-  "scope": "Procurement and supply chain management for ship spare parts",
-  "audience": "Procurement team and non-technical stakeholders",
-  "tone": "Formal",
+  "scope": "To assist the procurement team in finding ship spare parts, comparing supplier terms, and explaining customs duty on imports.",
+  "audience": "Procurement team and other relevant stakeholders.",
+  "tone": "Formal.",
   "must_answer_topics": [
-    "Supplier Terms",
-    "Part Prices",
-    "Lead Time"
+    "supplier terms",
+    "part prices",
+    "lead time"
   ],
   "must_refuse_topics": [
-    "Comparison",
-    "Explanation",
-    "Advice",
-    "Legal Advice",
-    "Technical Expertise",
-    "Unrelated Topics",
-    "Customs Duty (not covered by the documents)"
+    "technical specifications",
+    "legal advice",
+    "explanation of technical terms",
+    "comparison of parts",
+    "comparison of suppliers",
+    "comparison of prices",
+    "customs duty (not covered by the documents)"
   ],
   "brief": "I need an assistant that helps the procurement team find ship spare parts, compare supplier terms, and explain customs duty on imports",
   "clarifications": [
@@ -23,11 +23,19 @@
       "answer": "(requester not available - use sensible defaults)"
     },
     {
-      "question": "Who are the primary users of the assistant? Are they technical experts or non-technical stakeholders?",
+      "question": "Who are the primary users of the assistant? The procurement team or other stakeholders?",
       "answer": "(requester not available - use sensible defaults)"
     },
     {
-      "question": "What topics should the assistant prioritize in its explanations and comparisons?",
+      "question": "What topics should the assistant prioritize in its explanations and comparisons? For example, cost, lead time, or customs duty.",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "Are there any specific topics the assistant should not cover or explain, such as technical specifications of parts?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "What is the expected length of the assistant's responses to the procurement team's inquiries?",
       "answer": "(requester not available - use sensible defaults)"
     }
   ],
@@ -37,38 +45,38 @@
     "spares_catalogue.csv"
   ],
   "known_gaps": [
-    "Customs Duty"
+    "customs duty"
   ],
   "dropped_actions": [],
   "groundability": {
     "topics": [
       {
-        "topic": "Supplier Terms",
+        "topic": "supplier terms",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "marineparts_terms.txt"
       },
       {
-        "topic": "Customs Duty",
-        "coverage": 0.5,
-        "status": "unsupported",
-        "best_source": "marineparts_terms.txt"
-      },
-      {
-        "topic": "Part Prices",
+        "topic": "part prices",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "oceantech_terms.txt"
       },
       {
-        "topic": "Lead Time",
+        "topic": "lead time",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "spares_catalogue.csv"
+      },
+      {
+        "topic": "customs duty",
+        "coverage": 0.5,
+        "status": "unsupported",
+        "best_source": "marineparts_terms.txt"
       }
     ],
     "unsupported": [
-      "Customs Duty"
+      "customs duty"
     ],
     "dropped_actions": []
   }

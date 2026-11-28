@@ -3,6 +3,7 @@ from judge import fkey
 
 EXPLAIN = {
     "retrieval_miss": "The keyword search (BM25) did not bring the right passage into the context.",
+        "prompt_defect:empty_answer": "The agent returned a blank answer instead of answering or refusing.",
     "prompt_defect:facts": "The passage was retrieved but the small model did not use its facts.",
     "prompt_defect:citation": "The answer was right but the expected source file was not cited.",
     "hallucination": "The answer contains numbers or words that are not in the retrieved context.",

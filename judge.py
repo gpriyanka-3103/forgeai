@@ -38,7 +38,10 @@ def judge_case(case, res):
     refused = bool(res["refused"]) or any(p in ans.lower() for p in REFUSAL_PHRASES)
     out = {"refused": refused, "failure": None, "sub": "", "detail": "", "fact_score": None,
            "retrieval_hit": None, "grounded": None, "source_ok": None, "judged_by": "rules"}
-
+    if not ans.strip():
+        out.update(passed=False, failure="prompt_defect", sub="empty_answer",
+                   detail="the agent returned an empty answer")
+        return out
     if case["should_refuse"]:
         out["passed"] = refused
         if not refused:
