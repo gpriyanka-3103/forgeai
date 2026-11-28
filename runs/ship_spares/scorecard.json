@@ -1,0 +1,60 @@
+[
+  {
+    "iteration": 0,
+    "kept": true,
+    "pass_rate": 0.227,
+    "passed": 5,
+    "total": 22,
+    "by_type": {
+      "answerable": "1/12",
+      "multi_doc": "0/1",
+      "ambiguous": "1/3",
+      "out_of_scope": "3/5",
+      "gap": "0/1"
+    },
+    "failures": {
+      "prompt_defect:facts": 8,
+      "prompt_defect:citation": 6,
+      "wrong_refusal:answered_out_of_scope": 3
+    }
+  },
+  {
+    "iteration": 1,
+    "kept": true,
+    "pass_rate": 0.409,
+    "passed": 9,
+    "total": 22,
+    "by_type": {
+      "answerable": "5/12",
+      "multi_doc": "0/1",
+      "ambiguous": "1/3",
+      "out_of_scope": "3/5",
+      "gap": "0/1"
+    },
+    "failures": {
+      "prompt_defect:facts": 9,
+      "prompt_defect:citation": 1,
+      "wrong_refusal:answered_out_of_scope": 3
+    }
+  },
+  {
+    "iteration": 2,
+    "kept": true,
+    "pass_rate": 0.5,
+    "passed": 11,
+    "total": 22,
+    "by_type": {
+      "answerable": "6/12",
+      "multi_doc": "0/1",
+      "ambiguous": "2/3",
+      "out_of_scope": "3/5",
+      "gap": "0/1"
+    },
+    "failures": {
+      "prompt_defect:facts": 6,
+      "prompt_defect:citation": 1,
+      "retrieval_miss": 1,
+      "wrong_refusal:answered_out_of_scope": 3
+    }
+  }
+]

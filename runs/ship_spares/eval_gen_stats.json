@@ -1,0 +1,16 @@
+{
+  "attempted": 29,
+  "rejected": {
+    "key_facts_not_in_source": 8,
+    "bad_question": 4
+  },
+  "counts": {
+    "answerable": 12,
+    "multi_doc": 1,
+    "ambiguous": 3,
+    "out_of_scope": 5,
+    "gap": 1
+  },
+  "total": 22,
+  "rejected_total": 12
+}

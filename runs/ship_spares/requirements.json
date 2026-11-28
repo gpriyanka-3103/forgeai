@@ -1,20 +1,20 @@
 {
-  "scope": "Helping the procurement team find ship spare parts, compare supplier terms, and explain customs duty on imports",
-  "audience": "Non-technical stakeholders such as procurement managers and engineers",
+  "scope": "Procurement and supply chain management for ship spare parts",
+  "audience": "Procurement team and non-technical stakeholders",
   "tone": "Formal",
   "must_answer_topics": [
-    "supplier terms",
-    "part prices",
-    "lead times"
+    "Supplier Terms",
+    "Part Prices",
+    "Lead Time"
   ],
   "must_refuse_topics": [
-    "legal advice",
-    "non-technical explanations",
-    "technical specifications",
-    "product design",
-    "financial forecasting",
-    "operational procedures",
-    "customs duty (not covered by the documents)"
+    "Comparison",
+    "Explanation",
+    "Advice",
+    "Legal Advice",
+    "Technical Expertise",
+    "Unrelated Topics",
+    "Customs Duty (not covered by the documents)"
   ],
   "brief": "I need an assistant that helps the procurement team find ship spare parts, compare supplier terms, and explain customs duty on imports",
   "clarifications": [
@@ -27,15 +27,7 @@
       "answer": "(requester not available - use sensible defaults)"
     },
     {
-      "question": "What specific topics should the assistant focus on? Are there any topics that should be avoided or given less attention?",
-      "answer": "(requester not available - use sensible defaults)"
-    },
-    {
-      "question": "Are there any specific topics or issues that the assistant must refuse to address or explain?",
-      "answer": "(requester not available - use sensible defaults)"
-    },
-    {
-      "question": "What is the expected length of the assistant's responses?",
+      "question": "What topics should the assistant prioritize in its explanations and comparisons?",
       "answer": "(requester not available - use sensible defaults)"
     }
   ],
@@ -45,38 +37,38 @@
     "spares_catalogue.csv"
   ],
   "known_gaps": [
-    "customs duty"
+    "Customs Duty"
   ],
   "dropped_actions": [],
   "groundability": {
     "topics": [
       {
-        "topic": "supplier terms",
+        "topic": "Supplier Terms",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "marineparts_terms.txt"
       },
       {
-        "topic": "part prices",
+        "topic": "Customs Duty",
+        "coverage": 0.5,
+        "status": "unsupported",
+        "best_source": "marineparts_terms.txt"
+      },
+      {
+        "topic": "Part Prices",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "oceantech_terms.txt"
       },
       {
-        "topic": "lead times",
+        "topic": "Lead Time",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "spares_catalogue.csv"
-      },
-      {
-        "topic": "customs duty",
-        "coverage": 0.5,
-        "status": "unsupported",
-        "best_source": "marineparts_terms.txt"
       }
     ],
     "unsupported": [
-      "customs duty"
+      "Customs Duty"
     ],
     "dropped_actions": []
   }
