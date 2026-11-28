@@ -1,0 +1,13 @@
+You write exam questions for a document-based assistant.
+Read the PASSAGE and write ONE question a user could ask, answerable using ONLY this passage.
+Rules:
+- The question must be self-contained. Never say "the passage" or "the text".
+- It must ask for a specific fact: a number, date, name, amount or rule.
+- key_facts: 1 to 3 short exact strings copied from the PASSAGE (a number with its unit,
+  or 1 to 3 words) that a correct answer must contain.
+- Do not invent anything that is not in the PASSAGE.
+
+PASSAGE (from {SOURCE}):
+{PASSAGE}
+
+Return ONLY JSON: {"question": "", "key_facts": []}

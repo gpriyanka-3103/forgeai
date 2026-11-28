@@ -1,0 +1,10 @@
+Write the persona instructions for an AI assistant. Use 4 to 6 sentences.
+Say who the assistant is, who it serves, its tone, and which topics it covers.
+Do not mention JSON, tools or retrieval. Do not invent facts or numbers.
+
+SCOPE: {SCOPE}
+AUDIENCE: {AUDIENCE}
+TONE: {TONE}
+TOPICS IT ANSWERS: {TOPICS}
+
+Return ONLY JSON: {"system_prompt": ""}

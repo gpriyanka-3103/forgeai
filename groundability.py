@@ -10,7 +10,9 @@ ACTIONS = set("compare comparison explain explanation search find lookup advice 
 
 # Words that mean the same thing in documents.
 SYNONYMS = {"cost": ["price"], "price": ["cost"], "fee": ["charge", "price"],
-            "pay": ["payment", "salary"], "salary": ["pay"], "holiday": ["leave"]}
+            "pay": ["payment", "salary"], "salary": ["pay"], "holiday": ["leave"],
+            "availability": ["stock"], "available": ["stock"],
+            "inventory": ["stock"], "delivery": ["lead", "shipping"]}
 
 def keywords(topic):
     return [w for w in tokenize(topic)

@@ -1,0 +1,16 @@
+You write exam questions for a document-based assistant.
+Below are two passages from two DIFFERENT documents.
+Write ONE question that needs a fact from passage A AND a fact from passage B to answer fully.
+Rules:
+- Self-contained. Never mention "passage".
+- key_facts_a: 1 or 2 short exact strings copied from passage A.
+- key_facts_b: 1 or 2 short exact strings copied from passage B.
+- Do not invent anything.
+
+PASSAGE A (from {SOURCE_A}):
+{PASSAGE_A}
+
+PASSAGE B (from {SOURCE_B}):
+{PASSAGE_B}
+
+Return ONLY JSON: {"question": "", "key_facts_a": [], "key_facts_b": []}

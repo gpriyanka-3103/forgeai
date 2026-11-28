@@ -1,0 +1,7 @@
+Rewrite this question the way a busy employee might type it: casual, short, vague,
+or using everyday words instead of formal terms. The correct answer must stay the same.
+
+ORIGINAL QUESTION: {QUESTION}
+ANSWER MUST CONTAIN: {FACTS}
+
+Return ONLY JSON: {"question": ""}

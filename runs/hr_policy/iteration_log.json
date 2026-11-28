@@ -1,0 +1,74 @@
+[
+  {
+    "iteration": 1,
+    "score_before": 0.625,
+    "score_after": 0.625,
+    "rolled_back": false,
+    "changes": [
+      {
+        "category": "prompt_defect:citation",
+        "change": "added rule: Always fill 'sources' with the file names of the CONTEXT passages you used, written exactly as shown in square brackets.",
+        "addresses": [
+          "C02",
+          "C07",
+          "C09",
+          "C17",
+          "C18"
+        ],
+        "why": "5 case(s) failed as 'prompt_defect:citation'"
+      },
+      {
+        "category": "prompt_defect:facts",
+        "change": "retrieval.top_k 4 -> 6",
+        "addresses": [
+          "C04",
+          "C14",
+          "C15"
+        ],
+        "why": "3 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
+      }
+    ]
+  },
+  {
+    "iteration": 2,
+    "score_before": 0.625,
+    "score_after": 0.667,
+    "rolled_back": false,
+    "changes": [
+      {
+        "category": "prompt_defect:facts",
+        "change": "retrieval.chunk_size 150 -> 200",
+        "addresses": [
+          "C04",
+          "C13",
+          "C14",
+          "C15",
+          "C17",
+          "C18"
+        ],
+        "why": "6 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
+      }
+    ]
+  },
+  {
+    "iteration": 3,
+    "score_before": 0.667,
+    "score_after": 0.625,
+    "rolled_back": true,
+    "changes": [
+      {
+        "category": "prompt_defect:facts",
+        "change": "added rule: Find the sentence in the CONTEXT that holds the requested number, date or name, then answer with it in one complete sentence.",
+        "addresses": [
+          "C04",
+          "C09",
+          "C13",
+          "C14",
+          "C15",
+          "C17"
+        ],
+        "why": "6 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
+      }
+    ]
+  }
+]

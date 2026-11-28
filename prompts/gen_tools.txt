@@ -1,0 +1,13 @@
+You choose tools for an AI assistant. Attach ONLY tools the brief clearly needs.
+Fewer is better. An empty list is a valid answer.
+
+BRIEF: {BRIEF}
+SCOPE: {SCOPE}
+MUST-ANSWER TOPICS: {TOPICS}
+DOCUMENT FILES: {FILES}
+
+AVAILABLE TOOLS:
+{TOOLS}
+
+For each tool you pick, give a one-line reason that points to a need in the brief.
+Return ONLY JSON: {"tools": [{"name": "", "why": ""}]}

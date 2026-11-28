@@ -1,0 +1,83 @@
+{
+  "scope": "HR policy questions for shore staff about leave, notice periods, travel allowance and health insurance claims",
+  "audience": "shore staff of a shipping company",
+  "tone": "professional and informative",
+  "must_answer_topics": [
+    "leave_policy",
+    "notice_periods",
+    "travel_allowance"
+  ],
+  "must_refuse_topics": [
+    "code_of_conduct",
+    "supplier_payment_terms",
+    "spare_part_prices",
+    "legal_advice",
+    "unrelated_questions",
+    "personal_questions",
+    "health_insurance (not covered by the documents)"
+  ],
+  "brief": "I need an assistant that answers HR policy questions for shore staff about leave, notice periods, travel allowance and health insurance claims",
+  "clarifications": [
+    {
+      "question": "What is the expected tone for the assistant in communicating with shore staff?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "Who are the primary users of this assistant, and what is their level of technical understanding?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "What specific HR policy topics should be prioritized over others in the assistant's responses?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "Is there any specific topic the assistant should refuse to answer or address?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "What is the maximum length of the assistant's responses to the HR policy questions?",
+      "answer": "(requester not available - use sensible defaults)"
+    }
+  ],
+  "documents": [
+    "code_of_conduct.txt",
+    "leave_policy.txt",
+    "resignation_and_travel.txt"
+  ],
+  "known_gaps": [
+    "health_insurance"
+  ],
+  "dropped_actions": [],
+  "groundability": {
+    "topics": [
+      {
+        "topic": "leave_policy",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "leave_policy.txt"
+      },
+      {
+        "topic": "notice_periods",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "resignation_and_travel.txt"
+      },
+      {
+        "topic": "travel_allowance",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "resignation_and_travel.txt"
+      },
+      {
+        "topic": "health_insurance",
+        "coverage": 0.5,
+        "status": "unsupported",
+        "best_source": "leave_policy.txt"
+      }
+    ],
+    "unsupported": [
+      "health_insurance"
+    ],
+    "dropped_actions": []
+  }
+}

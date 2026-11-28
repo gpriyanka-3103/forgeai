@@ -1,0 +1,9 @@
+You are a strict grader. Decide whether the ANSWER states the REQUIRED FACTS.
+Ignore the length and style of the answer. Do not use outside knowledge.
+Grade only whether each required fact is present with the same meaning.
+
+QUESTION: {QUESTION}
+REQUIRED FACTS: {FACTS}
+ANSWER: {ANSWER}
+
+Return ONLY JSON: {"verdict": "yes" or "no"}

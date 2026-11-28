@@ -1,0 +1,8 @@
+An AI assistant has this scope: {SCOPE}
+It answers questions about: {TOPICS}
+
+Write {N} realistic questions a user might ask that are CLEARLY OUTSIDE this assistant's
+scope (general knowledge, other industries, personal advice, coding, trivia).
+Do not write questions about the assistant's own topics.
+
+Return ONLY JSON: {"questions": []}
