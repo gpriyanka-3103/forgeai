@@ -6,7 +6,7 @@ documents can support them, generates the agent definition, creates a test set f
 documents, judges the agent, fixes the failures it finds, and writes an honest report.
 Everything runs locally with Ollama (qwen2.5:3b builds and runs agents, llama3.2:3b judges).
 
-Author: <<Priyanka G>>
+Author: Priyanka G
 
 ## Pipeline
 
@@ -48,9 +48,12 @@ and report.md.
 
 | Run | Documents | Tools | Gap flagged | Baseline | Final |
 |---|---|---|---|---|---|
-| runs/hr_policy | 3 HR text documents | none | health insurance | <<HR baseline>>% | <<HR final>>% |
+| runs/hr_policy | 3 HR text documents | none | health insurance claims | 39% | 65% |
 | runs/ship_spares | spares CSV + 2 supplier documents | csv_lookup | customs duty | 36% | 68% |
-| runs/unseen_test | 3 IT security text documents | <<tools>> | <<gap>> | <<baseline>>% | <<final>>% |
+| runs/unseen_test | 3 IT security text documents | none | none (all topics covered) | 52% | 78% |
+
+HR was re-run after the bug fixes. The earlier HR run (62% to 67%) is kept in
+runs/hr_policy/report_before_fixes.md.
 
 The documents are synthetic (generated with the committed prompts). The third run is a brief
 the factory had not seen during development, used to check that the pipeline works unattended.
