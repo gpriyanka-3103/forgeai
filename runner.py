@@ -72,8 +72,8 @@ class Agent:
                     if m in self.known_files and m not in srcs:
                         srcs.append(m)
                     if refused:
-                            out["answer"] = "The documents do not cover this, so I can't answer it."
-                            srcs = []            
+                        out["answer"] = "The documents do not cover this, so I can't answer it."
+                        srcs = []            
         return {"answer": answer_text(out), "sources": srcs, "refused": bool(refused),
                 "retrieved": [h["id"] for h in hits], "retrieved_sources": [h["source"] for h in hits],
                 "context": context, "tool_calls": tool_log,

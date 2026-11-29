@@ -77,8 +77,9 @@ runs/ship_spares/report_before_fixes.md.
 
 ## What still fails (honest limitations)
 
-- Multi-document questions still fail (0 of 3 in the ship run). Keyword search plus a 3B
-  model does not combine two documents reliably.
+- Multi-document questions are the weakest area: 0 of 4 in the final HR run, 0 of 3 in the
+  final ship run, 1 of 4 in the unseen run. Keyword search plus a 3B model does not combine
+  two documents reliably.
 - The agent and the judge are small 3B models on a CPU. In most failures the right text was
   retrieved and the model still answered badly.
 - Correctness is mostly string matching of key facts, so a correct answer in different words
@@ -94,6 +95,12 @@ runs/ship_spares/report_before_fixes.md.
 - One ship test question still does not name a supplier, so it remains ambiguous.
 - Not done: the stretch goals (prompt tournament, budget enforcement, human checkpoint,
   baseline comparison, regression mode, web UI and hosting).
+- The judge checks the refused flag, not the answer text. In a manual test the agent wrote
+  "Paris" to a general-knowledge question while setting refused to true. The runner now
+  replaces the answer with a standard refusal whenever refused is true. The committed runs
+  were made before this fix, so their scores do not reflect it.
+- The third (unseen) brief and its documents were written by me after development. It shows
+  that the pipeline runs unattended on a new topic, not that it works on every brief.
 
 ## Video
 
