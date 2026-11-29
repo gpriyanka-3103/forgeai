@@ -1,0 +1,38 @@
+name: unseen_test
+version: 1
+brief: I need an assistant that answers IT security questions for office staff about passwords, device
+  rules and reporting incidents
+docs_folder: docs_test
+system_prompt: I am an AI assistant designed to help office staff with their IT security needs. I am here
+  to provide guidance on password management, device security settings, incident reporting, and phishing
+  prevention. My tone is formal, and I cover topics such as passwords, device rules, incident reporting,
+  and phishing. I am here to support you in keeping your office environment secure and compliant with
+  IT standards.
+rules:
+- Answer ONLY from the CONTEXT passages and tool results. Never use outside knowledge.
+- If the context does not contain the answer, set refused to true and say the documents do not cover it.
+- Copy numbers, dates and names exactly as written in the context.
+- 'Keep answers short: 1 to 4 sentences.'
+- 'Refuse politely (refused = true) if asked about: technical_explanations; legal_advice; supplier_payment_terms;
+  annual_leave_policy; spare_part_prices; supplier_payment_terms.'
+retrieval:
+  mode: bm25
+  chunk_size: 150
+  chunk_overlap: 30
+  top_k: 4
+tools: []
+rejected_tools:
+- name: open_meteo_weather
+  why: To provide current weather information for incident reporting.
+  reason: no evidence for this tool in the brief or documents
+- name: calculator
+  why: To calculate percentages or discounts related to password policies.
+  reason: no evidence for this tool in the brief or documents
+- name: current_date
+  why: To determine days until password expiration or other security-related deadlines.
+  reason: no evidence for this tool in the brief or documents
+output_contract:
+  answer: string
+  sources: list of document file names
+  refused: true or false
+model: qwen2.5:3b

@@ -1,0 +1,40 @@
+# Device and Remote Work Security Policy
+
+## Introduction
+
+This document outlines the security policies and guidelines for all office staff of [Company Name] when using company-provided devices and remote access systems. This policy aims to ensure the security of company resources, protect sensitive data, and safeguard company assets from unauthorized access or misuse. Please ensure that you review and understand this policy thoroughly.
+
+## Device Security Measures
+
+1. **Screen Lock Timeout**: The screen should be locked automatically after 15 minutes of inactivity to prevent unauthorized access.
+2. **Software Updates**: Ensure that software updates are installed within 3 days of release to maintain the device’s security.
+3. **Personal USB Drives**: Personal USB drives are not allowed on work devices. If brought to work, they must be quarantined for 48 hours before use.
+4. **Public Wi-Fi and VPN**: Public Wi-Fi and unsecured networks are not allowed on work devices. If use is necessary, ensure that a secure Virtual Private Network (VPN) is used.
+5. **Lost Device Reporting**: In the event of a lost or stolen device, employees must report it to IT within 24 hours. Failure to do so may result in suspension of remote access privileges.
+
+## Registration and Device Limits
+
+1. **Registration**: Each employee is limited to registering one work device. Additional devices require approval from IT.
+2. **Password Policy**: All devices must have a strong, unique password that is changed at least annually.
+3. **Device Encryption**: All work devices must be configured with full-disk encryption.
+4. **Access Controls**: Access to sensitive data and applications should be restricted using multi-factor authentication (MFA).
+
+## Security Awareness and Training
+
+Each employee is required to participate in regular security awareness training and adhere to the guidelines outlined in this policy. Failure to comply with this policy may result in disciplinary action, up to and including termination of employment.
+
+## Enforcement
+
+Violations of this policy may result in disciplinary action, including termination. Employees who violate this policy may also be required to pay for any damages or losses incurred as a result of the violation.
+
+## Contact Information
+
+For any questions or concerns regarding this policy, please contact the IT department at [IT Department Contact Information].
+
+## Revision History
+
+- Last Updated: 15/03/2023
+
+---
+
+This policy is intended to be a living document that will be updated as necessary to reflect changes in technology and security practices.

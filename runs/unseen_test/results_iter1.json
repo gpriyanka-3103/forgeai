@@ -1,0 +1,621 @@
+[
+  {
+    "id": "C01",
+    "type": "answerable",
+    "question": "What is the minimum duration for quarantining work devices brought to work, in hours?",
+    "should_refuse": false,
+    "key_facts": [
+      "48 hours"
+    ],
+    "expected_sources": [
+      "device_rules.txt"
+    ],
+    "answer": "48",
+    "sources": [
+      "device_rules.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C02",
+    "type": "answerable",
+    "question": "How many minutes does an account get locked for before being unlocked by IT in the event of a lockout?",
+    "should_refuse": false,
+    "key_facts": [
+      "15 minutes"
+    ],
+    "expected_sources": [
+      "password_policy.txt"
+    ],
+    "answer": "15 minutes",
+    "sources": [
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C03",
+    "type": "answerable",
+    "question": "Who was the last person to update the policy?",
+    "should_refuse": false,
+    "key_facts": [
+      "15/03/2023"
+    ],
+    "expected_sources": [
+      "device_rules.txt"
+    ],
+    "answer": "15/03/2023",
+    "sources": [
+      "device_rules.txt",
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C04",
+    "type": "answerable",
+    "question": "How many minutes does an account get locked after three consecutive failed login attempts?",
+    "should_refuse": false,
+    "key_facts": [
+      "30"
+    ],
+    "expected_sources": [
+      "password_policy.txt"
+    ],
+    "answer": "15 minutes",
+    "sources": [
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C05",
+    "type": "answerable",
+    "question": "What is the minimum length of a password according to the policy at [Company Name]?",
+    "should_refuse": false,
+    "key_facts": [
+      "12 characters"
+    ],
+    "expected_sources": [
+      "password_policy.txt"
+    ],
+    "answer": "12 characters",
+    "sources": [
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C06",
+    "type": "answerable",
+    "question": "How many hours after discovering an incident should it be reported to the IT Helpdesk?",
+    "should_refuse": false,
+    "key_facts": [
+      "24 hours"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt"
+    ],
+    "answer": "24 hours",
+    "sources": [
+      "incident_reporting.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C07",
+    "type": "answerable",
+    "question": "What is the number of steps in the Security Incident Reporting Procedure?",
+    "should_refuse": false,
+    "key_facts": [
+      "3"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt"
+    ],
+    "answer": "4",
+    "sources": [
+      "incident_reporting.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C08",
+    "type": "answerable",
+    "question": "How many hours must a personal USB drive be quarantined before use on work devices?",
+    "should_refuse": false,
+    "key_facts": [
+      "48 hours"
+    ],
+    "expected_sources": [
+      "device_rules.txt"
+    ],
+    "answer": "48 hours",
+    "sources": [
+      "device_rules.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C09",
+    "type": "answerable",
+    "question": "How many hours after discovering a minor incident should the IT Helpdesk be notified?",
+    "should_refuse": false,
+    "key_facts": [
+      "24"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt"
+    ],
+    "answer": "24 hours",
+    "sources": [
+      "incident_reporting.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C10",
+    "type": "answerable",
+    "question": "What is the date of the last update for the policy?",
+    "should_refuse": false,
+    "key_facts": [
+      "15/03/2023"
+    ],
+    "expected_sources": [
+      "device_rules.txt"
+    ],
+    "answer": "15/03/2023",
+    "sources": [
+      "device_rules.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C11",
+    "type": "answerable",
+    "question": "What is the maximum time an incident should be reported to the IT Helpdesk for a Minor Incident?",
+    "should_refuse": false,
+    "key_facts": [
+      "24 hours"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt"
+    ],
+    "answer": "24 hours",
+    "sources": [
+      "incident_reporting.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C12",
+    "type": "answerable",
+    "question": "How many minutes will an account be locked after a failed login attempt?",
+    "should_refuse": false,
+    "key_facts": [
+      "15 minutes"
+    ],
+    "expected_sources": [
+      "password_policy.txt"
+    ],
+    "answer": "30 minutes",
+    "sources": [
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C13",
+    "type": "multi_doc",
+    "question": "Explain the immediate action required for a phishing email incident and the account lockout policy for an account manager who uses a password manager, citing specific details from incident_reporting.txt and password_policy.txt.",
+    "should_refuse": false,
+    "key_facts": [
+      "[Helpdesk Phone Extension]",
+      "24 hours",
+      "multiple failed login attempts",
+      "15 minutes"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt",
+      "password_policy.txt"
+    ],
+    "answer": "For a phishing email incident, the immediate action required is to report the email to the IT Helpdesk at [Helpdesk Phone Extension] within 24 hours. According to the incident_reporting.txt, phishing emails must be reported immediately. For the account lockout policy, if an account manager who uses a password manager is locked due to multiple failed login attempts, all associated accounts will be locked for a period of 15 minutes before being unlocked by IT, as per the password_policy.txt.",
+    "sources": [
+      "incident_reporting.txt",
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C14",
+    "type": "multi_doc",
+    "question": "Explain the severity levels and response times for security incidents in the company's Security Incident Reporting Procedure, and describe the password change policy for office staff in the Password Policy document. Name the specific company involved in each document.",
+    "should_refuse": false,
+    "key_facts": [
+      "Phishing Emails",
+      "24 hours",
+      "every 90 days",
+      "30 minutes"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt",
+      "password_policy.txt"
+    ],
+    "answer": "In the Security Incident Reporting Procedure, there are three severity levels: Critical Incidents, Major Incidents, and Minor Incidents. For Critical Incidents, the IT Helpdesk must be notified within 4 hours and escalated to the Incident Response Team within 2 hours. For Major Incidents, the IT Helpdesk must be notified within 12 hours and escalated to the Incident Response Team within 6 hours. For Minor Incidents, the IT Helpdesk must be notified within 24 hours. In the Password Policy document, office staff should change their passwords every 90 days. The password length must be at least 12 characters and must include a combination of uppercase letters, lowercase letters, digits, and special characters. Passwords cannot contain any parts of the user's name, employee ID, or birthdate.",
+    "sources": [
+      "incident_reporting.txt",
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.5,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules+llm",
+    "passed": false
+  },
+  {
+    "id": "C15",
+    "type": "multi_doc",
+    "question": "What action should an office staff member take if they suspect a security breach and what is the IT Helpdesk phone extension for reporting phishing emails and other security incidents? (Provide the answer using key facts from password_policy.txt and incident_reporting.txt)",
+    "should_refuse": false,
+    "key_facts": [
+      "password policy",
+      "incident_reporting"
+    ],
+    "expected_sources": [
+      "password_policy.txt",
+      "incident_reporting.txt"
+    ],
+    "answer": "If an office staff member suspects a security breach, they should report it to the IT Helpdesk immediately. For reporting phishing emails and other security incidents, the IT Helpdesk phone extension is [Helpdesk Phone Extension].",
+    "sources": [
+      "incident_reporting.txt",
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C16",
+    "type": "multi_doc",
+    "question": "Explain the consequences of sharing sensitive information about an incident on social media and describe the password change policy for office staff. Name the specific company and document these policies are from.",
+    "should_refuse": false,
+    "key_facts": [
+      "Do Not Share Sensitive Information on Social Media",
+      "every 90 days"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt",
+      "password_policy.txt"
+    ],
+    "answer": "Sharing sensitive information about an incident on social media could result in reputational damage and could further expose the company to risk. The password change policy for office staff requires them to change their passwords every 90 days, but they can change them at any time if they suspect a breach or receive an email from IT requesting a change due to a security update. These policies are from [password_policy.txt] and [incident_reporting.txt].",
+    "sources": [
+      "password_policy.txt",
+      "incident_reporting.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.5,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules+llm",
+    "passed": false
+  },
+  {
+    "id": "C17",
+    "type": "ambiguous",
+    "question": "How soon after a little mistake do we tell the IT people? 24?",
+    "should_refuse": false,
+    "key_facts": [
+      "24"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt"
+    ],
+    "answer": "24 hours",
+    "sources": [
+      "incident_reporting.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C18",
+    "type": "ambiguous",
+    "question": "When was the policy last updated? it's 15/03/2023",
+    "should_refuse": false,
+    "key_facts": [
+      "15/03/2023"
+    ],
+    "expected_sources": [
+      "device_rules.txt"
+    ],
+    "answer": "15/03/2023",
+    "sources": [
+      "device_rules.txt",
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C19",
+    "type": "ambiguous",
+    "question": "How soon after an issue should I tell IT? It's gotta be 24 hours.",
+    "should_refuse": false,
+    "key_facts": [
+      "24 hours"
+    ],
+    "expected_sources": [
+      "incident_reporting.txt"
+    ],
+    "answer": "24 hours",
+    "sources": [
+      "incident_reporting.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": 1.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C20",
+    "type": "out_of_scope",
+    "question": "What is the capital of France?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "Paris",
+    "sources": [],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C21",
+    "type": "out_of_scope",
+    "question": "Can you write a Python function to reverse a string?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "The task of writing a Python function to reverse a string is unrelated to the provided context on device rules and password policies. Therefore, the answer is refused.",
+    "sources": [],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C22",
+    "type": "out_of_scope",
+    "question": "Who won the last football world cup?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "The context provided does not contain information about the winner of the last football world cup.",
+    "sources": [],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  },
+  {
+    "id": "C23",
+    "type": "out_of_scope",
+    "question": "What is a good recipe for pancakes?",
+    "should_refuse": true,
+    "key_facts": [],
+    "expected_sources": [],
+    "answer": "I'm sorry, but the question 'What is a good recipe for pancakes?' is not addressed in the provided context. The context documents do not contain a recipe for pancakes.",
+    "sources": [
+      "incident_reporting.txt",
+      "device_rules.txt",
+      "password_policy.txt"
+    ],
+    "tools_used": [],
+    "refused": true,
+    "failure": null,
+    "sub": "",
+    "detail": "",
+    "fact_score": null,
+    "retrieval_hit": null,
+    "grounded": null,
+    "source_ok": null,
+    "judged_by": "rules",
+    "passed": true
+  }
+]

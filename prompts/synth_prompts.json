@@ -23,4 +23,17 @@
     "out": "docs_ship/oceantech_terms.txt",
     "prompt": "Write a realistic supplier terms document for OceanTech Supply, a ship spares supplier, about 400 words. Include payment terms in days, minimum order value in dollars, express shipping surcharge percent, return policy days, warranty months, and emergency delivery rules. Use section headings. Output only the document text."
   }
+    ,
+  {
+    "out": "docs_test/password_policy.txt",
+    "prompt": "Write a realistic Password and Account Policy for office staff of a company, about 400 words. Include specific numbers: minimum password length, password change interval in days, number of failed logins before lockout, lockout duration in minutes, multi-factor authentication rules, and password manager rules. Use section headings. Output only the document text."
+  },
+  {
+    "out": "docs_test/device_rules.txt",
+    "prompt": "Write a realistic Device and Remote Work Security Policy for office staff of a company, about 400 words. Include specific numbers: screen lock timeout in minutes, how often software updates must be installed in days, rules for personal USB drives, rules for public Wi-Fi and VPN, lost device reporting deadline in hours, and how many devices an employee may register. Use section headings. Output only the document text."
+  },
+  {
+    "out": "docs_test/incident_reporting.txt",
+    "prompt": "Write a realistic Security Incident Reporting Procedure for office staff of a company, about 400 words. Include specific numbers: deadline in hours to report a phishing email, who to contact and the helpdesk phone extension, severity levels with response times in hours, how long incident records are kept in months, and what staff must not do after an incident. Use section headings. Output only the document text."
+  }
 ]

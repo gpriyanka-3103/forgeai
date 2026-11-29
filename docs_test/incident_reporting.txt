@@ -1,0 +1,35 @@
+# Security Incident Reporting Procedure
+
+## Introduction
+This document outlines the Security Incident Reporting Procedure for the office staff of our company. It is designed to ensure that security incidents are reported and managed promptly, and to maintain a secure environment for all employees.
+
+## Reporting Security Incidents
+1. **Phishing Emails**: If a phishing email is received, it must be reported immediately. Employees should report such emails to the IT Helpdesk at [Helpdesk Phone Extension] within 24 hours. Failure to do so may affect incident response and escalation processes.
+
+2. **Other Incidents**: For any other security incidents, including data breaches, system compromises, or unauthorized access attempts, the IT Helpdesk should be contacted as soon as possible. The IT Helpdesk is available 24/7 on [Helpdesk Phone Extension]. The incident should be reported within [24 hours] of discovery.
+
+## Severity Levels and Response Times
+Incidents are categorized based on their severity, which determines the response time and escalation process.
+
+1. **Critical Incidents**: These include data breaches, system compromises, and unauthorized access attempts. The IT Helpdesk must be notified within [4 hours] of discovery, and the incident should be escalated to the Incident Response Team within [2 hours] of notification.
+
+2. **Major Incidents**: These include significant data loss, significant system outages, or major security vulnerabilities. The IT Helpdesk must be notified within [12 hours] of discovery, and the incident should be escalated to the Incident Response Team within [6 hours] of notification.
+
+3. **Minor Incidents**: These include minor data loss, minor system outages, or minor security vulnerabilities. The IT Helpdesk must be notified within [24 hours] of discovery, and the incident should be escalated to the Incident Response Team within [24 hours] of notification.
+
+## Incident Records
+All incident records will be kept for at least [6 months] to ensure that lessons can be learned from previous incidents and to aid in the investigation and response to future incidents.
+
+## Reporting Guidelines
+1. **Do Not Panic**: The most important rule is to remain calm and not to panic. Panic can lead to poor decision-making and further complications.
+
+2. **Do Not Discuss the Incident Outside the Helpdesk**: All discussions regarding the incident should be kept within the IT Helpdesk team. This ensures the confidentiality of the incident and allows for a more focused and effective response.
+
+3. **Do Not Share Sensitive Information on Social Media**: Do not share any details of the incident on any social media platforms or with anyone outside of the IT Helpdesk team. Sharing sensitive information could result in reputational damage and could further expose the company to risk.
+
+4. **Do Not Attempt to Solve the Incident Yourself**: Attempting to solve the incident yourself can lead to further complications and may prevent the incident from being handled by the appropriate IT Helpdesk team.
+
+## Conclusion
+This Security Incident Reporting Procedure is designed to ensure the prompt detection, reporting, and response to security incidents. It is essential that all office staff members understand and follow this procedure to help maintain a secure and safe working environment.
+
+By adhering to this procedure, we can ensure that our company's security is maintained, and any security incidents are handled effectively.

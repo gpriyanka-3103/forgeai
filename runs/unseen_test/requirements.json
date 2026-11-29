@@ -1,0 +1,79 @@
+{
+  "scope": "IT security for office staff",
+  "audience": "office staff",
+  "tone": "formal",
+  "must_answer_topics": [
+    "passwords",
+    "device_rules",
+    "incident_reporting",
+    "phishing"
+  ],
+  "must_refuse_topics": [
+    "technical_explanations",
+    "legal_advice",
+    "supplier_payment_terms",
+    "annual_leave_policy",
+    "spare_part_prices",
+    "supplier_payment_terms"
+  ],
+  "brief": "I need an assistant that answers IT security questions for office staff about passwords, device rules and reporting incidents",
+  "clarifications": [
+    {
+      "question": "What is the target audience for the assistant (e.g., office staff, IT professionals)?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "Should the assistant's tone be formal or more casual, considering the sensitive nature of the content?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "Which specific topics should the assistant prioritize in its responses (e.g., password strength, phishing prevention)?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "Is there any specific content the assistant should refuse to generate or answer (e.g., detailed technical explanations)?",
+      "answer": "(requester not available - use sensible defaults)"
+    },
+    {
+      "question": "What is the maximum length of the assistant's responses to ensure they are concise and to the point?",
+      "answer": "(requester not available - use sensible defaults)"
+    }
+  ],
+  "documents": [
+    "device_rules.txt",
+    "incident_reporting.txt",
+    "password_policy.txt"
+  ],
+  "known_gaps": [],
+  "dropped_actions": [],
+  "groundability": {
+    "topics": [
+      {
+        "topic": "passwords",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "password_policy.txt"
+      },
+      {
+        "topic": "device_rules",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "device_rules.txt"
+      },
+      {
+        "topic": "incident_reporting",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "incident_reporting.txt"
+      },
+      {
+        "topic": "phishing",
+        "coverage": 1.0,
+        "status": "covered",
+        "best_source": "incident_reporting.txt"
+      }
+    ],
+    "unsupported": [],
+    "dropped_actions": []
+  }
+}
