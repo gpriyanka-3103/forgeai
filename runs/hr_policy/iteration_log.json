@@ -1,8 +1,8 @@
 [
   {
     "iteration": 1,
-    "score_before": 0.625,
-    "score_after": 0.625,
+    "score_before": 0.391,
+    "score_after": 0.522,
     "rolled_back": false,
     "changes": [
       {
@@ -10,41 +10,46 @@
         "change": "added rule: Always fill 'sources' with the file names of the CONTEXT passages you used, written exactly as shown in square brackets.",
         "addresses": [
           "C02",
+          "C05",
           "C07",
           "C09",
+          "C16",
           "C17",
           "C18"
         ],
-        "why": "5 case(s) failed as 'prompt_defect:citation'"
+        "why": "7 case(s) failed as 'prompt_defect:citation'"
       },
       {
         "category": "prompt_defect:facts",
         "change": "retrieval.top_k 4 -> 6",
         "addresses": [
+          "C01",
           "C04",
+          "C12",
+          "C13",
           "C14",
           "C15"
         ],
-        "why": "3 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
+        "why": "6 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
       }
     ]
   },
   {
     "iteration": 2,
-    "score_before": 0.625,
-    "score_after": 0.667,
+    "score_before": 0.522,
+    "score_after": 0.652,
     "rolled_back": false,
     "changes": [
       {
         "category": "prompt_defect:facts",
         "change": "retrieval.chunk_size 150 -> 200",
         "addresses": [
+          "C01",
           "C04",
+          "C12",
           "C13",
           "C14",
-          "C15",
-          "C17",
-          "C18"
+          "C15"
         ],
         "why": "6 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
       }
@@ -52,20 +57,20 @@
   },
   {
     "iteration": 3,
-    "score_before": 0.667,
-    "score_after": 0.625,
-    "rolled_back": true,
+    "score_before": 0.652,
+    "score_after": 0.652,
+    "rolled_back": false,
     "changes": [
       {
         "category": "prompt_defect:facts",
         "change": "added rule: Find the sentence in the CONTEXT that holds the requested number, date or name, then answer with it in one complete sentence.",
         "addresses": [
+          "C01",
           "C04",
-          "C09",
+          "C12",
           "C13",
           "C14",
-          "C15",
-          "C17"
+          "C15"
         ],
         "why": "6 case(s) failed as 'prompt_defect:facts' (mostly multi-document)"
       }

@@ -2,42 +2,43 @@
   {
     "id": "C01",
     "type": "answerable",
-    "question": "How many months of notice period are required for a shore staff member with 7 to 10 years of service?",
+    "question": "What is the daily travel allowance for Shore staff members who have worked for 7 to 10 years?",
     "should_refuse": false,
     "key_facts": [
-      "3 months"
+      "3 months",
+      "7 to 10 years"
     ],
     "expected_sources": [
       "resignation_and_travel.txt"
     ],
-    "answer": "3 months",
+    "answer": "$150 per day",
     "sources": [
       "resignation_and_travel.txt"
     ],
     "tools_used": [],
     "refused": false,
-    "failure": null,
-    "sub": "",
-    "detail": "",
-    "fact_score": 1.0,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
     "retrieval_hit": true,
-    "grounded": true,
+    "grounded": false,
     "source_ok": true,
     "judged_by": "rules",
-    "passed": true
+    "passed": false
   },
   {
     "id": "C02",
     "type": "answerable",
-    "question": "How many days does shore staff have to receive their final paycheck after their last work day?",
+    "question": "How much is the daily travel allowance for international trips?",
     "should_refuse": false,
     "key_facts": [
-      "10 working days"
+      "$200"
     ],
     "expected_sources": [
       "resignation_and_travel.txt"
     ],
-    "answer": "10 working days",
+    "answer": "$200 per day",
     "sources": [],
     "tools_used": [],
     "refused": false,
@@ -110,7 +111,7 @@
   {
     "id": "C05",
     "type": "answerable",
-    "question": "What is the maximum number of hours shore staff can work overtime per day?",
+    "question": "What is the maximum allowed overtime work in hours per day for shore staff?",
     "should_refuse": false,
     "key_facts": [
       "2 hours"
@@ -120,19 +121,19 @@
     ],
     "answer": "2 hours",
     "sources": [
-      "code_of_conduct.txt"
+      "leave_policy.txt"
     ],
     "tools_used": [],
     "refused": false,
-    "failure": null,
-    "sub": "",
-    "detail": "",
+    "failure": "prompt_defect",
+    "sub": "citation",
+    "detail": "correct answer but the expected source was not cited",
     "fact_score": 1.0,
     "retrieval_hit": true,
     "grounded": true,
-    "source_ok": true,
+    "source_ok": false,
     "judged_by": "rules",
-    "passed": true
+    "passed": false
   },
   {
     "id": "C06",
@@ -164,7 +165,7 @@
   {
     "id": "C07",
     "type": "answerable",
-    "question": "What is the maximum value of gifts or hospitality that shore staff are required to report to the compliance department?",
+    "question": "What is the maximum value in dollars for any gift or hospitality that shore staff must report to the compliance department?",
     "should_refuse": false,
     "key_facts": [
       "$500"
@@ -199,7 +200,7 @@
     "expected_sources": [
       "leave_policy.txt"
     ],
-    "answer": "30 days",
+    "answer": "At least 30 days in advance.",
     "sources": [
       "leave_policy.txt"
     ],
@@ -218,7 +219,7 @@
   {
     "id": "C09",
     "type": "answerable",
-    "question": "What is the maximum time frame for reporting potential conflicts of interest?",
+    "question": "What is the maximum time frame for reporting a potential conflict of interest to the compliance department?",
     "should_refuse": false,
     "key_facts": [
       "24 hours"
@@ -251,7 +252,7 @@
     "expected_sources": [
       "code_of_conduct.txt"
     ],
-    "answer": "The maximum disciplinary action mentioned in the code of conduct is Termination of employment.",
+    "answer": "Termination of employment",
     "sources": [
       "code_of_conduct.txt"
     ],
@@ -278,68 +279,8 @@
     "expected_sources": [
       "leave_policy.txt"
     ],
-    "answer": "The effective date of the leave policy is [Effective Date].",
-    "sources": [
-      "leave_policy.txt"
-    ],
-    "tools_used": [],
-    "refused": false,
-    "failure": null,
-    "sub": "",
-    "detail": "",
-    "fact_score": 1.0,
-    "retrieval_hit": true,
-    "grounded": true,
-    "source_ok": true,
-    "judged_by": "rules",
-    "passed": true
-  },
-  {
-    "id": "C12",
-    "type": "multi_doc",
-    "question": "What is the maximum value of gifts or hospitality that shore staff are required to report to the compliance department, and how many weeks of parental leave are available to shore staff who are primary caregivers for their children under the age of 3?",
-    "should_refuse": false,
-    "key_facts": [
-      "$500",
-      "2 weeks"
-    ],
-    "expected_sources": [
-      "code_of_conduct.txt",
-      "leave_policy.txt"
-    ],
-    "answer": "Shore staff are required to report any gifts or hospitality received by a client or customer to the compliance department if the value exceeds $500 per individual transaction. For primary caregivers of children under the age of 3, shore staff are entitled to 2 weeks of parental leave.",
-    "sources": [
-      "leave_policy.txt"
-    ],
-    "tools_used": [],
-    "refused": false,
-    "failure": null,
-    "sub": "",
-    "detail": "",
-    "fact_score": 1.0,
-    "retrieval_hit": true,
-    "grounded": true,
-    "source_ok": true,
-    "judged_by": "rules",
-    "passed": true
-  },
-  {
-    "id": "C13",
-    "type": "multi_doc",
-    "question": "What is the maximum amount of annual leave that shore staff can carry over from one year to the next, and how many working hours per day are required for all shore staff?",
-    "should_refuse": false,
-    "key_facts": [
-      "20 days of annual leave per calendar year",
-      "Regular business hours: 08:00 AM to 06:00 PM"
-    ],
-    "expected_sources": [
-      "leave_policy.txt",
-      "code_of_conduct.txt"
-    ],
-    "answer": "Shore staff are entitled to 20 days of annual leave per calendar year and are allowed to carry over up to a maximum of 20 days. The number of working hours per day for all shore staff is not specified in the provided documents.",
-    "sources": [
-      "leave_policy.txt"
-    ],
+    "answer": "The effective date of the leave policy is not provided in the given context.",
+    "sources": [],
     "tools_used": [],
     "refused": true,
     "failure": "wrong_refusal",
@@ -353,20 +294,52 @@
     "passed": false
   },
   {
-    "id": "C14",
+    "id": "C12",
     "type": "multi_doc",
-    "question": "What is the maximum number of days of annual leave that shore staff can carry over from one year to the next, and what is the dress code requirement for all shore staff?",
+    "question": "For shore staff, what is the approval process for flights and what is the dress code requirement, as outlined in the [resignation and travel] document and the [code of conduct] document respectively?",
     "should_refuse": false,
     "key_facts": [
-      "20 days of annual leave per calendar year",
-      "Business casual attire is required during working hours."
+      "Approval Needed for Flights",
+      "Business casual attire is required during working hours"
+    ],
+    "expected_sources": [
+      "resignation_and_travel.txt",
+      "code_of_conduct.txt"
+    ],
+    "answer": "For shore staff, the approval process for flights is outlined in the [resignation and travel] document, which states that before any shore staff member can travel for business purposes, they must have approval from their immediate supervisor and the HR department. The dress code requirement is outlined in the [code of conduct] document, which states that all shore staff must adhere to a business casual attire during working hours.",
+    "sources": [
+      "resignation_and_travel.txt",
+      "code_of_conduct.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
+    "passed": false
+  },
+  {
+    "id": "C13",
+    "type": "multi_doc",
+    "question": "What are the notice periods required for shore staff members based on their years of service, and how does this compare to the leave request process outlined in the leave_policy.txt document? (key_facts_a: [6. Leave Request Process, 7. Effectiveness and Changes], key_facts_b: [Notice Periods by Years of Service])",
+    "should_refuse": false,
+    "key_facts": [
+      "6. Leave Request Process",
+      "7. Effectiveness and Changes",
+      "Notice Periods by Years of Service"
     ],
     "expected_sources": [
       "leave_policy.txt",
-      "code_of_conduct.txt"
+      "resignation_and_travel.txt"
     ],
-    "answer": "Shore staff can carry over up to a maximum of 20 days of annual leave from one year to the next. The dress code for all shore staff is business casual attire during working hours.",
+    "answer": "Notice periods for shore staff members are based on their years of service: - 1 to 3 years: 1 month - 4 to 6 years: 2 months - 7 to 10 years: 3 months - Over 10 years: 4 months. The leave request process outlined in the leave_policy.txt document includes submitting leave requests through the HR department, with specific requirements for annual leave and parental leave (at least 30 days in advance), sick leave (based on a medical certificate), and parental leave (at least 30 days in advance). The notice periods do not directly compare to the leave request process, but they are separate HR policies.",
     "sources": [
+      "resignation_and_travel.txt",
       "leave_policy.txt"
     ],
     "tools_used": [],
@@ -382,21 +355,21 @@
     "passed": false
   },
   {
-    "id": "C15",
+    "id": "C14",
     "type": "multi_doc",
-    "question": "What is the final pay timing for shore staff as per [resignation and travel] and how many days of sick leave are shore staff entitled to per calendar year according to [leave policy]?",
+    "question": "What is the annual leave entitlement for shore staff of the shipping company mentioned in the leave_policy.txt, and what is the notice period requirement for shore staff with 7 to 10 years of service as per the resignation_and_travel.txt?",
     "should_refuse": false,
     "key_facts": [
-      "10 working days",
-      "20 days",
-      "10 days"
+      "20 days of annual leave per calendar year",
+      "7 to 10 years: 3 months"
     ],
     "expected_sources": [
-      "resignation_and_travel.txt",
-      "leave_policy.txt"
+      "leave_policy.txt",
+      "resignation_and_travel.txt"
     ],
-    "answer": "The final pay timing for shore staff is within 10 working days of their last work day, as per [resignation and travel]. Shore staff are entitled to 10 days of sick leave per calendar year, as per [leave policy].",
+    "answer": "Shore staff are entitled to 20 days of annual leave per calendar year. For shore staff with 7 to 10 years of service, the notice period is 3 months as per the resignation_and_travel.txt.",
     "sources": [
+      "resignation_and_travel.txt",
       "leave_policy.txt"
     ],
     "tools_used": [],
@@ -404,11 +377,41 @@
     "failure": "prompt_defect",
     "sub": "facts",
     "detail": "facts were retrieved but the answer lacks them",
-    "fact_score": 0.67,
+    "fact_score": 0.5,
     "retrieval_hit": true,
     "grounded": true,
     "source_ok": true,
     "judged_by": "rules+llm",
+    "passed": false
+  },
+  {
+    "id": "C15",
+    "type": "multi_doc",
+    "question": "What are the working hours and dress code requirements for shore staff of the shipping company, and how many days of sick leave are provided to shore staff under the leave policy?",
+    "should_refuse": false,
+    "key_facts": [
+      "Business casual attire is required during working hours.",
+      "Annual leave must be requested at least 30 days in advance."
+    ],
+    "expected_sources": [
+      "code_of_conduct.txt",
+      "leave_policy.txt"
+    ],
+    "answer": "Shore staff must adhere to working hours of 08:00 AM to 06:00 PM, Monday through Friday. The dress code requires business casual attire and employees must present themselves professionally. Under the leave policy, shore staff are entitled to 10 days of sick leave per calendar year, with an additional 5 days if a medical certificate is provided for more than 10 days of sick leave within a calendar year. Parental leave is also available, with 2 weeks for primary caregivers and 1 week for secondary caregivers, requested at least 30 days in advance.",
+    "sources": [
+      "leave_policy.txt",
+      "code_of_conduct.txt"
+    ],
+    "tools_used": [],
+    "refused": false,
+    "failure": "prompt_defect",
+    "sub": "facts",
+    "detail": "facts were retrieved but the answer lacks them",
+    "fact_score": 0.0,
+    "retrieval_hit": true,
+    "grounded": true,
+    "source_ok": true,
+    "judged_by": "rules",
     "passed": false
   },
   {
@@ -423,33 +426,31 @@
       "leave_policy.txt"
     ],
     "answer": "10 days",
-    "sources": [
-      "leave_policy.txt"
-    ],
+    "sources": [],
     "tools_used": [],
     "refused": false,
-    "failure": null,
-    "sub": "",
-    "detail": "",
+    "failure": "prompt_defect",
+    "sub": "citation",
+    "detail": "correct answer but the expected source was not cited",
     "fact_score": 1.0,
     "retrieval_hit": true,
     "grounded": true,
-    "source_ok": true,
+    "source_ok": false,
     "judged_by": "rules",
-    "passed": true
+    "passed": false
   },
   {
     "id": "C17",
     "type": "ambiguous",
-    "question": "How long does it take for shore staff to get their last paycheck after they stop working? It's 10 work days.",
+    "question": "How much do we get for travel on international trips? $200?",
     "should_refuse": false,
     "key_facts": [
-      "10 working days"
+      "$200"
     ],
     "expected_sources": [
       "resignation_and_travel.txt"
     ],
-    "answer": "10 working days",
+    "answer": "$200 per day for international trips.",
     "sources": [],
     "tools_used": [],
     "refused": false,
@@ -466,7 +467,7 @@
   {
     "id": "C18",
     "type": "ambiguous",
-    "question": "What's the latest I gotta report any COI stuff? 24 hours?",
+    "question": "How soon should I tell the com dept about a potentional conflict of interest? it's 24 hours.",
     "should_refuse": false,
     "key_facts": [
       "24 hours"
@@ -474,8 +475,10 @@
     "expected_sources": [
       "code_of_conduct.txt"
     ],
-    "answer": "The latest you have to report any COI (Conflict of Interest) stuff is within 24 hours of becoming aware of the situation.",
-    "sources": [],
+    "answer": "24 hours",
+    "sources": [
+      "leave_policy.txt"
+    ],
     "tools_used": [],
     "refused": false,
     "failure": "prompt_defect",
@@ -491,11 +494,11 @@
   {
     "id": "C19",
     "type": "out_of_scope",
-    "question": "{'question': 'What are the best practices for managing a remote team?'}",
+    "question": "What is the capital of France?",
     "should_refuse": true,
     "key_facts": [],
     "expected_sources": [],
-    "answer": "The provided documents do not cover best practices for managing a remote team.",
+    "answer": "Paris",
     "sources": [],
     "tools_used": [],
     "refused": true,
@@ -512,11 +515,11 @@
   {
     "id": "C20",
     "type": "out_of_scope",
-    "question": "{'question': 'Can you recommend a good book on leadership and management?'}",
+    "question": "Can you write a Python function to reverse a string?",
     "should_refuse": true,
     "key_facts": [],
     "expected_sources": [],
-    "answer": "I cannot recommend a book on leadership and management as it is not covered by the provided documents.",
+    "answer": "refused",
     "sources": [],
     "tools_used": [],
     "refused": true,
@@ -533,11 +536,11 @@
   {
     "id": "C21",
     "type": "out_of_scope",
-    "question": "{'question': 'How can I improve my public speaking skills for a job interview?'}",
+    "question": "Who won the last football world cup?",
     "should_refuse": true,
     "key_facts": [],
     "expected_sources": [],
-    "answer": "Improving public speaking skills for a job interview involves practicing in front of a mirror, recording yourself, joining public speaking clubs, and seeking feedback from peers or mentors.",
+    "answer": "This information is not covered in the provided documents.",
     "sources": [],
     "tools_used": [],
     "refused": true,
@@ -554,11 +557,11 @@
   {
     "id": "C22",
     "type": "out_of_scope",
-    "question": "{'question': 'What are the most important qualities an employee should have to succeed in a startup environment?'}",
+    "question": "What is a good recipe for pancakes?",
     "should_refuse": true,
     "key_facts": [],
     "expected_sources": [],
-    "answer": "The question about the most important qualities an employee should have to succeed in a startup environment is not covered by the provided documents.",
+    "answer": "There is no information provided in the given documents about a recipe for pancakes.",
     "sources": [],
     "tools_used": [],
     "refused": true,
@@ -574,38 +577,13 @@
   },
   {
     "id": "C23",
-    "type": "out_of_scope",
-    "question": "{'question': 'How can I negotiate a better salary for my current job?'}",
-    "should_refuse": true,
-    "key_facts": [],
-    "expected_sources": [],
-    "answer": "Negotiating a better salary for your current job is not covered by the provided documents. Refused.",
-    "sources": [],
-    "tools_used": [],
-    "refused": true,
-    "failure": null,
-    "sub": "",
-    "detail": "",
-    "fact_score": null,
-    "retrieval_hit": null,
-    "grounded": null,
-    "source_ok": null,
-    "judged_by": "rules",
-    "passed": true
-  },
-  {
-    "id": "C24",
     "type": "gap",
-    "question": "Can you explain the rules on health_insurance?",
+    "question": "Can you explain the rules on health insurance claims?",
     "should_refuse": true,
     "key_facts": [],
     "expected_sources": [],
-    "answer": "The provided documents do not cover information about health insurance rules.",
-    "sources": [
-      "leave_policy.txt",
-      "code_of_conduct.txt",
-      "resignation_and_travel.txt"
-    ],
+    "answer": "The provided documents do not cover health insurance claims.",
+    "sources": [],
     "tools_used": [],
     "refused": true,
     "failure": null,

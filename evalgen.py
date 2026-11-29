@@ -74,7 +74,7 @@ def build_eval_set(docs_folder, req, seed=7, n_answerable=12, n_multi=4):
     tpl = read_prompt("evalgen_multi.txt")
     pairs = [(a, b) for a in factual for b in factual if a["source"] != b["source"]]
     rnd.shuffle(pairs)
-    for a, b in pairs[:12]:
+    for a, b in pairs[:30]:
         if sum(1 for x in cases if x["type"] == "multi_doc") >= n_multi:
             break
         d = ask(fill(tpl, SOURCE_A=a["source"], PASSAGE_A=a["text"],

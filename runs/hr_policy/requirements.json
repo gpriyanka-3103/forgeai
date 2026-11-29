@@ -1,41 +1,41 @@
 {
-  "scope": "HR policy questions for shore staff about leave, notice periods, travel allowance and health insurance claims",
-  "audience": "shore staff of a shipping company",
-  "tone": "professional and informative",
+  "scope": "HR policy questions for shore staff about leave, notice periods, travel allowance, and health insurance claims",
+  "audience": "shore staff",
+  "tone": "sensible defaults",
   "must_answer_topics": [
-    "leave_policy",
-    "notice_periods",
-    "travel_allowance"
+    "leave",
+    "notice periods",
+    "travel allowance"
   ],
   "must_refuse_topics": [
-    "code_of_conduct",
-    "supplier_payment_terms",
-    "spare_part_prices",
-    "legal_advice",
-    "unrelated_questions",
-    "personal_questions",
-    "health_insurance (not covered by the documents)"
+    "code of conduct",
+    "supplier payment terms",
+    "spare part prices",
+    "legal advice",
+    "explanation",
+    "search",
+    "health insurance claims (not covered by the documents)"
   ],
   "brief": "I need an assistant that answers HR policy questions for shore staff about leave, notice periods, travel allowance and health insurance claims",
   "clarifications": [
     {
-      "question": "What is the expected tone for the assistant in communicating with shore staff?",
+      "question": "What is the preferred tone for the assistant in communicating with shore staff?",
       "answer": "(requester not available - use sensible defaults)"
     },
     {
-      "question": "Who are the primary users of this assistant, and what is their level of technical understanding?",
+      "question": "Who are the primary users of the assistant (e.g., HR managers, shore staff)?",
       "answer": "(requester not available - use sensible defaults)"
     },
     {
-      "question": "What specific HR policy topics should be prioritized over others in the assistant's responses?",
+      "question": "Are there any specific HR policies or procedures that should be excluded from the assistant's responses?",
       "answer": "(requester not available - use sensible defaults)"
     },
     {
-      "question": "Is there any specific topic the assistant should refuse to answer or address?",
+      "question": "How detailed should the answers be for each topic (e.g., leave, notice periods, travel allowance)?",
       "answer": "(requester not available - use sensible defaults)"
     },
     {
-      "question": "What is the maximum length of the assistant's responses to the HR policy questions?",
+      "question": "Should the assistant provide links to the full documents for further reading?",
       "answer": "(requester not available - use sensible defaults)"
     }
   ],
@@ -45,38 +45,38 @@
     "resignation_and_travel.txt"
   ],
   "known_gaps": [
-    "health_insurance"
+    "health insurance claims"
   ],
   "dropped_actions": [],
   "groundability": {
     "topics": [
       {
-        "topic": "leave_policy",
+        "topic": "leave",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "leave_policy.txt"
       },
       {
-        "topic": "notice_periods",
+        "topic": "notice periods",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "resignation_and_travel.txt"
       },
       {
-        "topic": "travel_allowance",
+        "topic": "travel allowance",
         "coverage": 1.0,
         "status": "covered",
         "best_source": "resignation_and_travel.txt"
       },
       {
-        "topic": "health_insurance",
-        "coverage": 0.5,
+        "topic": "health insurance claims",
+        "coverage": 0.33,
         "status": "unsupported",
         "best_source": "leave_policy.txt"
       }
     ],
     "unsupported": [
-      "health_insurance"
+      "health insurance claims"
     ],
     "dropped_actions": []
   }

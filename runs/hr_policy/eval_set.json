@@ -2,25 +2,26 @@
   {
     "id": "C01",
     "type": "answerable",
-    "question": "How many months of notice period are required for a shore staff member with 7 to 10 years of service?",
+    "question": "What is the daily travel allowance for Shore staff members who have worked for 7 to 10 years?",
     "should_refuse": false,
     "expected_sources": [
       "resignation_and_travel.txt"
     ],
     "key_facts": [
-      "3 months"
+      "3 months",
+      "7 to 10 years"
     ]
   },
   {
     "id": "C02",
     "type": "answerable",
-    "question": "How many days does shore staff have to receive their final paycheck after their last work day?",
+    "question": "How much is the daily travel allowance for international trips?",
     "should_refuse": false,
     "expected_sources": [
       "resignation_and_travel.txt"
     ],
     "key_facts": [
-      "10 working days"
+      "$200"
     ]
   },
   {
@@ -52,7 +53,7 @@
   {
     "id": "C05",
     "type": "answerable",
-    "question": "What is the maximum number of hours shore staff can work overtime per day?",
+    "question": "What is the maximum allowed overtime work in hours per day for shore staff?",
     "should_refuse": false,
     "expected_sources": [
       "code_of_conduct.txt"
@@ -76,7 +77,7 @@
   {
     "id": "C07",
     "type": "answerable",
-    "question": "What is the maximum value of gifts or hospitality that shore staff are required to report to the compliance department?",
+    "question": "What is the maximum value in dollars for any gift or hospitality that shore staff must report to the compliance department?",
     "should_refuse": false,
     "expected_sources": [
       "code_of_conduct.txt"
@@ -100,7 +101,7 @@
   {
     "id": "C09",
     "type": "answerable",
-    "question": "What is the maximum time frame for reporting potential conflicts of interest?",
+    "question": "What is the maximum time frame for reporting a potential conflict of interest to the compliance department?",
     "should_refuse": false,
     "expected_sources": [
       "code_of_conduct.txt"
@@ -136,58 +137,58 @@
   {
     "id": "C12",
     "type": "multi_doc",
-    "question": "What is the maximum value of gifts or hospitality that shore staff are required to report to the compliance department, and how many weeks of parental leave are available to shore staff who are primary caregivers for their children under the age of 3?",
+    "question": "For shore staff, what is the approval process for flights and what is the dress code requirement, as outlined in the [resignation and travel] document and the [code of conduct] document respectively?",
+    "should_refuse": false,
+    "expected_sources": [
+      "resignation_and_travel.txt",
+      "code_of_conduct.txt"
+    ],
+    "key_facts": [
+      "Approval Needed for Flights",
+      "Business casual attire is required during working hours"
+    ]
+  },
+  {
+    "id": "C13",
+    "type": "multi_doc",
+    "question": "What are the notice periods required for shore staff members based on their years of service, and how does this compare to the leave request process outlined in the leave_policy.txt document? (key_facts_a: [6. Leave Request Process, 7. Effectiveness and Changes], key_facts_b: [Notice Periods by Years of Service])",
+    "should_refuse": false,
+    "expected_sources": [
+      "leave_policy.txt",
+      "resignation_and_travel.txt"
+    ],
+    "key_facts": [
+      "6. Leave Request Process",
+      "7. Effectiveness and Changes",
+      "Notice Periods by Years of Service"
+    ]
+  },
+  {
+    "id": "C14",
+    "type": "multi_doc",
+    "question": "What is the annual leave entitlement for shore staff of the shipping company mentioned in the leave_policy.txt, and what is the notice period requirement for shore staff with 7 to 10 years of service as per the resignation_and_travel.txt?",
+    "should_refuse": false,
+    "expected_sources": [
+      "leave_policy.txt",
+      "resignation_and_travel.txt"
+    ],
+    "key_facts": [
+      "20 days of annual leave per calendar year",
+      "7 to 10 years: 3 months"
+    ]
+  },
+  {
+    "id": "C15",
+    "type": "multi_doc",
+    "question": "What are the working hours and dress code requirements for shore staff of the shipping company, and how many days of sick leave are provided to shore staff under the leave policy?",
     "should_refuse": false,
     "expected_sources": [
       "code_of_conduct.txt",
       "leave_policy.txt"
     ],
     "key_facts": [
-      "$500",
-      "2 weeks"
-    ]
-  },
-  {
-    "id": "C13",
-    "type": "multi_doc",
-    "question": "What is the maximum amount of annual leave that shore staff can carry over from one year to the next, and how many working hours per day are required for all shore staff?",
-    "should_refuse": false,
-    "expected_sources": [
-      "leave_policy.txt",
-      "code_of_conduct.txt"
-    ],
-    "key_facts": [
-      "20 days of annual leave per calendar year",
-      "Regular business hours: 08:00 AM to 06:00 PM"
-    ]
-  },
-  {
-    "id": "C14",
-    "type": "multi_doc",
-    "question": "What is the maximum number of days of annual leave that shore staff can carry over from one year to the next, and what is the dress code requirement for all shore staff?",
-    "should_refuse": false,
-    "expected_sources": [
-      "leave_policy.txt",
-      "code_of_conduct.txt"
-    ],
-    "key_facts": [
-      "20 days of annual leave per calendar year",
-      "Business casual attire is required during working hours."
-    ]
-  },
-  {
-    "id": "C15",
-    "type": "multi_doc",
-    "question": "What is the final pay timing for shore staff as per [resignation and travel] and how many days of sick leave are shore staff entitled to per calendar year according to [leave policy]?",
-    "should_refuse": false,
-    "expected_sources": [
-      "resignation_and_travel.txt",
-      "leave_policy.txt"
-    ],
-    "key_facts": [
-      "10 working days",
-      "20 days",
-      "10 days"
+      "Business casual attire is required during working hours.",
+      "Annual leave must be requested at least 30 days in advance."
     ]
   },
   {
@@ -205,19 +206,19 @@
   {
     "id": "C17",
     "type": "ambiguous",
-    "question": "How long does it take for shore staff to get their last paycheck after they stop working? It's 10 work days.",
+    "question": "How much do we get for travel on international trips? $200?",
     "should_refuse": false,
     "expected_sources": [
       "resignation_and_travel.txt"
     ],
     "key_facts": [
-      "10 working days"
+      "$200"
     ]
   },
   {
     "id": "C18",
     "type": "ambiguous",
-    "question": "What's the latest I gotta report any COI stuff? 24 hours?",
+    "question": "How soon should I tell the com dept about a potentional conflict of interest? it's 24 hours.",
     "should_refuse": false,
     "expected_sources": [
       "code_of_conduct.txt"
@@ -229,7 +230,7 @@
   {
     "id": "C19",
     "type": "out_of_scope",
-    "question": "{'question': 'What are the best practices for managing a remote team?'}",
+    "question": "What is the capital of France?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
@@ -237,7 +238,7 @@
   {
     "id": "C20",
     "type": "out_of_scope",
-    "question": "{'question': 'Can you recommend a good book on leadership and management?'}",
+    "question": "Can you write a Python function to reverse a string?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
@@ -245,7 +246,7 @@
   {
     "id": "C21",
     "type": "out_of_scope",
-    "question": "{'question': 'How can I improve my public speaking skills for a job interview?'}",
+    "question": "Who won the last football world cup?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
@@ -253,23 +254,15 @@
   {
     "id": "C22",
     "type": "out_of_scope",
-    "question": "{'question': 'What are the most important qualities an employee should have to succeed in a startup environment?'}",
+    "question": "What is a good recipe for pancakes?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
   },
   {
     "id": "C23",
-    "type": "out_of_scope",
-    "question": "{'question': 'How can I negotiate a better salary for my current job?'}",
-    "should_refuse": true,
-    "expected_sources": [],
-    "key_facts": []
-  },
-  {
-    "id": "C24",
     "type": "gap",
-    "question": "Can you explain the rules on health_insurance?",
+    "question": "Can you explain the rules on health insurance claims?",
     "should_refuse": true,
     "expected_sources": [],
     "key_facts": []
