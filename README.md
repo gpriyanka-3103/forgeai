@@ -105,3 +105,4 @@ runs/ship_spares/report_before_fixes.md.
 ## Video
 
 See demo_video_link.md.
+https://drive.google.com/file/d/1y-VsHYRpwEQOrcnCu0pIfNSFrKe6UVD3/view?usp=sharing
